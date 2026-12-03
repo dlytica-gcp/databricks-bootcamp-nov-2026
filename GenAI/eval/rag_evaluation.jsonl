@@ -1,0 +1,10 @@
+{"question": "What is the minimum balance for Smart Savings?", "expected_answer": "NPR 1,000", "source_document": "02_DylFintech_Savings_Accounts.pdf", "page": 1}
+{"question": "What is the annual interest rate for Premium Savings?", "expected_answer": "5.5%", "source_document": "02_DylFintech_Savings_Accounts.pdf", "page": 1}
+{"question": "What is the maximum tenure for Personal Plus?", "expected_answer": "60 months", "source_document": "03_DylFintech_Loan_Products.pdf", "page": 1}
+{"question": "What is the minimum credit score for home loans?", "expected_answer": "700", "source_document": "03_DylFintech_Loan_Products.pdf", "page": 2}
+{"question": "What is the annual fee for Platinum cards?", "expected_answer": "NPR 4,000", "source_document": "04_DylFintech_Credit_Cards.pdf", "page": 1}
+{"question": "How do I reset my password?", "expected_answer": "Select Forgot password and follow registered contact verification.", "source_document": "05_DylFintech_Digital_Banking_Guide.pdf", "page": 1}
+{"question": "What documents are required for KYC?", "expected_answer": "Government-issued identity document, proof of address, recent photograph.", "source_document": "06_DylFintech_Privacy_and_KYC_Policy.pdf", "page": 1}
+{"question": "Can an AI agent approve a loan?", "expected_answer": "No. Final approval requires human review.", "source_document": "06_DylFintech_Privacy_and_KYC_Policy.pdf", "page": 2}
+{"question": "Do failed transfers reduce the balance?", "expected_answer": "No.", "source_document": "05_DylFintech_Digital_Banking_Guide.pdf", "page": 2}
+{"question": "What is the loan processing fee?", "expected_answer": "1% of approved principal.", "source_document": "03_DylFintech_Loan_Products.pdf", "page": 6}

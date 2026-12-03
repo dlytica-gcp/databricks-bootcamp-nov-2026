@@ -1,0 +1,13 @@
+# Workshop development dependencies; install only what each notebook needs.
+databricks-sdk
+databricks-ai-search
+openai
+pypdf
+pandas
+mlflow>=3
+langgraph
+mcp
+streamlit
+fastapi
+uvicorn
+tabulate

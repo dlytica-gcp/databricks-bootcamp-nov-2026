@@ -1,0 +1,11 @@
+product_id,policy_group_id,product_name,loan_type,minimum_loan_amount,maximum_loan_amount,annual_interest_rate,minimum_tenure_months,maximum_tenure_months,collateral_required,currency,is_active
+LP0001,PG001,Personal Plus,Personal,50000,1500000,10.5,12,60,false,NPR,true
+LP0002,PG001,Personal Flex,Personal,50000,1000000,11.5,6,48,false,NPR,true
+LP0003,PG002,Dream Home,Home,500000,15000000,8.5,60,240,true,NPR,true
+LP0004,PG002,Home Upgrade,Home,300000,5000000,9.0,24,120,true,NPR,true
+LP0005,PG003,Drive Easy,Auto,200000,5000000,9.5,12,84,true,NPR,true
+LP0006,PG003,Drive Electric,Auto,200000,4000000,8.9,12,84,true,NPR,true
+LP0007,PG004,Future Scholar,Education,100000,3000000,8.0,12,120,false,NPR,true
+LP0008,PG004,Study Abroad,Education,200000,5000000,9.0,12,120,false,NPR,true
+LP0009,PG005,Enterprise Starter,Business,100000,3000000,12.0,12,60,true,NPR,true
+LP0010,PG005,Enterprise Growth,Business,500000,10000000,11.0,12,84,true,NPR,true

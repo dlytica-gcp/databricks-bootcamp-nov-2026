@@ -1,0 +1,5 @@
+{"question": "Which product is linked to application A0002?", "expected_answer": "LP0002", "expected_tool": "get_loan_application"}
+{"question": "Does C0001 meet preliminary Personal Plus criteria?", "expected_answer": "Yes", "expected_tool": "check_loan_eligibility"}
+{"question": "How many loan applications exist?", "expected_answer": 300, "expected_tool": "genie"}
+{"question": "Draft a response to ticket T0001.", "expected_answer": "Explain personal loan requirements; pause for human approval.", "expected_tool": "get_support_ticket"}
+{"question": "What is the credit score of C0001?", "expected_answer": 720, "expected_tool": "get_customer_profile"}

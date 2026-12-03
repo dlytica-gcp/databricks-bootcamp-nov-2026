@@ -1,0 +1,10 @@
+command: ["python", "serve.py"]
+env:
+  - name: MODEL
+    value: "databricks-meta-llama-3-3-70b-instruct"
+  - name: INDEX
+    value: "dylfintech.genai.banking_vector_index"
+  - name: SEARCH_ENDPOINT
+    value: "dylfintech-search"
+  - name: APP_URL
+    value: "REPLACE_ME"

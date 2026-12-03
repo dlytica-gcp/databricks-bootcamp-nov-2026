@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+databricks-sdk
+databricks-ai-search
+openai

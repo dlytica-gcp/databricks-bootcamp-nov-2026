@@ -1,0 +1,201 @@
+ticket_id,customer_id,created_date,subject,description,priority,status,channel
+T0001,C0001,2026-09-13,Loan inquiry,Please explain the personal loan eligibility requirements.,High,Open,Chat
+T0002,C0131,2026-09-10,Transfer failure,My mobile transfer failed. How can I check its status?,High,Open,Phone
+T0003,C0035,2026-10-22,Card security,I misplaced my card. How can I freeze it?,Medium,Open,Email
+T0004,C0100,2026-09-11,Card security,I misplaced my card. How can I freeze it?,Medium,Resolved,Phone
+T0005,C0082,2026-10-01,KYC verification,What documents do I need to complete KYC?,Low,Open,Email
+T0006,C0090,2026-11-23,Card security,I misplaced my card. How can I freeze it?,Low,Resolved,Chat
+T0007,C0055,2026-09-24,Transfer failure,My mobile transfer failed. How can I check its status?,High,Open,Chat
+T0008,C0191,2026-10-29,KYC verification,What documents do I need to complete KYC?,Low,Pending,Email
+T0009,C0018,2026-09-09,Savings fees,What is the minimum balance for Smart Savings?,Low,Resolved,Chat
+T0010,C0044,2026-09-13,Savings fees,What is the minimum balance for Smart Savings?,High,Pending,Email
+T0011,C0063,2026-09-07,Transfer failure,My mobile transfer failed. How can I check its status?,High,Open,Chat
+T0012,C0192,2026-11-27,Password reset,I forgot my digital banking password. What should I do?,Medium,Pending,Chat
+T0013,C0065,2026-09-22,Loan inquiry,Please explain the personal loan eligibility requirements.,Medium,Open,Email
+T0014,C0051,2026-11-15,Password reset,I forgot my digital banking password. What should I do?,Medium,Open,Chat
+T0015,C0148,2026-10-21,Card security,I misplaced my card. How can I freeze it?,Medium,Pending,Phone
+T0016,C0017,2026-11-09,Savings fees,What is the minimum balance for Smart Savings?,High,Resolved,Phone
+T0017,C0075,2026-09-17,Transfer failure,My mobile transfer failed. How can I check its status?,Low,Open,Email
+T0018,C0047,2026-09-27,Savings fees,What is the minimum balance for Smart Savings?,High,Resolved,Email
+T0019,C0168,2026-11-07,KYC verification,What documents do I need to complete KYC?,Low,Resolved,Phone
+T0020,C0175,2026-10-16,Savings fees,What is the minimum balance for Smart Savings?,Low,Open,Chat
+T0021,C0101,2026-09-21,Savings fees,What is the minimum balance for Smart Savings?,Low,Open,Email
+T0022,C0156,2026-10-06,Card security,I misplaced my card. How can I freeze it?,Low,Pending,Email
+T0023,C0084,2026-11-23,Savings fees,What is the minimum balance for Smart Savings?,Medium,Resolved,Email
+T0024,C0035,2026-10-26,Password reset,I forgot my digital banking password. What should I do?,High,Resolved,Email
+T0025,C0154,2026-10-24,Transfer failure,My mobile transfer failed. How can I check its status?,Low,Open,Email
+T0026,C0177,2026-11-09,Savings fees,What is the minimum balance for Smart Savings?,Medium,Open,Phone
+T0027,C0044,2026-09-29,Savings fees,What is the minimum balance for Smart Savings?,Medium,Resolved,Chat
+T0028,C0039,2026-10-31,Savings fees,What is the minimum balance for Smart Savings?,High,Open,Phone
+T0029,C0076,2026-11-24,KYC verification,What documents do I need to complete KYC?,High,Open,Chat
+T0030,C0101,2026-10-16,Password reset,I forgot my digital banking password. What should I do?,Medium,Open,Phone
+T0031,C0152,2026-10-27,Statement request,How do I download my account statement?,Low,Resolved,Phone
+T0032,C0092,2026-09-24,Savings fees,What is the minimum balance for Smart Savings?,Low,Open,Email
+T0033,C0134,2026-10-09,Loan inquiry,Please explain the personal loan eligibility requirements.,High,Pending,Email
+T0034,C0143,2026-10-09,KYC verification,What documents do I need to complete KYC?,High,Open,Email
+T0035,C0167,2026-11-25,Statement request,How do I download my account statement?,High,Pending,Email
+T0036,C0015,2026-10-27,KYC verification,What documents do I need to complete KYC?,High,Resolved,Chat
+T0037,C0028,2026-10-19,Password reset,I forgot my digital banking password. What should I do?,High,Open,Chat
+T0038,C0143,2026-11-14,Loan inquiry,Please explain the personal loan eligibility requirements.,Low,Pending,Chat
+T0039,C0027,2026-11-23,Transfer failure,My mobile transfer failed. How can I check its status?,High,Open,Chat
+T0040,C0074,2026-10-29,KYC verification,What documents do I need to complete KYC?,Medium,Resolved,Phone
+T0041,C0146,2026-11-17,Transfer failure,My mobile transfer failed. How can I check its status?,High,Open,Chat
+T0042,C0125,2026-10-29,Loan inquiry,Please explain the personal loan eligibility requirements.,High,Open,Email
+T0043,C0182,2026-10-29,Transfer failure,My mobile transfer failed. How can I check its status?,Medium,Pending,Phone
+T0044,C0130,2026-09-03,Password reset,I forgot my digital banking password. What should I do?,Medium,Resolved,Chat
+T0045,C0173,2026-09-29,KYC verification,What documents do I need to complete KYC?,Low,Pending,Chat
+T0046,C0072,2026-09-15,Savings fees,What is the minimum balance for Smart Savings?,Medium,Pending,Chat
+T0047,C0114,2026-11-13,Loan inquiry,Please explain the personal loan eligibility requirements.,Low,Pending,Chat
+T0048,C0015,2026-10-24,Password reset,I forgot my digital banking password. What should I do?,Medium,Pending,Email
+T0049,C0002,2026-09-20,Transfer failure,My mobile transfer failed. How can I check its status?,Low,Resolved,Email
+T0050,C0112,2026-09-25,Transfer failure,My mobile transfer failed. How can I check its status?,High,Open,Phone
+T0051,C0040,2026-10-16,Password reset,I forgot my digital banking password. What should I do?,Low,Resolved,Phone
+T0052,C0161,2026-10-25,Statement request,How do I download my account statement?,Low,Pending,Email
+T0053,C0064,2026-10-15,Statement request,How do I download my account statement?,Low,Pending,Email
+T0054,C0102,2026-09-14,Transfer failure,My mobile transfer failed. How can I check its status?,High,Pending,Chat
+T0055,C0096,2026-11-14,Card security,I misplaced my card. How can I freeze it?,High,Pending,Chat
+T0056,C0075,2026-09-20,Statement request,How do I download my account statement?,Low,Open,Phone
+T0057,C0026,2026-10-07,Password reset,I forgot my digital banking password. What should I do?,Low,Pending,Chat
+T0058,C0018,2026-10-03,Statement request,How do I download my account statement?,Medium,Open,Chat
+T0059,C0166,2026-09-21,Savings fees,What is the minimum balance for Smart Savings?,Low,Open,Chat
+T0060,C0125,2026-10-12,Transfer failure,My mobile transfer failed. How can I check its status?,Medium,Open,Phone
+T0061,C0132,2026-11-01,Savings fees,What is the minimum balance for Smart Savings?,High,Open,Email
+T0062,C0160,2026-10-16,Transfer failure,My mobile transfer failed. How can I check its status?,Low,Resolved,Chat
+T0063,C0190,2026-09-02,Transfer failure,My mobile transfer failed. How can I check its status?,Medium,Open,Phone
+T0064,C0138,2026-10-17,Password reset,I forgot my digital banking password. What should I do?,Low,Open,Phone
+T0065,C0144,2026-10-02,Savings fees,What is the minimum balance for Smart Savings?,Low,Pending,Phone
+T0066,C0008,2026-11-19,Savings fees,What is the minimum balance for Smart Savings?,Low,Pending,Phone
+T0067,C0155,2026-09-29,Savings fees,What is the minimum balance for Smart Savings?,High,Pending,Chat
+T0068,C0070,2026-09-29,KYC verification,What documents do I need to complete KYC?,Low,Resolved,Phone
+T0069,C0119,2026-11-26,Card security,I misplaced my card. How can I freeze it?,Medium,Resolved,Phone
+T0070,C0148,2026-10-08,Loan inquiry,Please explain the personal loan eligibility requirements.,Medium,Resolved,Email
+T0071,C0080,2026-10-15,Statement request,How do I download my account statement?,Medium,Pending,Phone
+T0072,C0116,2026-11-01,Card security,I misplaced my card. How can I freeze it?,High,Pending,Email
+T0073,C0009,2026-09-07,Savings fees,What is the minimum balance for Smart Savings?,Low,Resolved,Chat
+T0074,C0088,2026-10-01,Loan inquiry,Please explain the personal loan eligibility requirements.,Low,Pending,Phone
+T0075,C0187,2026-09-17,Savings fees,What is the minimum balance for Smart Savings?,Low,Open,Phone
+T0076,C0191,2026-11-28,Savings fees,What is the minimum balance for Smart Savings?,Medium,Open,Phone
+T0077,C0128,2026-10-21,Password reset,I forgot my digital banking password. What should I do?,Medium,Resolved,Phone
+T0078,C0055,2026-11-26,KYC verification,What documents do I need to complete KYC?,Medium,Resolved,Email
+T0079,C0027,2026-09-04,Savings fees,What is the minimum balance for Smart Savings?,High,Resolved,Phone
+T0080,C0170,2026-10-03,Card security,I misplaced my card. How can I freeze it?,Low,Resolved,Phone
+T0081,C0148,2026-09-16,Card security,I misplaced my card. How can I freeze it?,Low,Pending,Chat
+T0082,C0119,2026-11-07,Statement request,How do I download my account statement?,Low,Pending,Email
+T0083,C0196,2026-11-22,KYC verification,What documents do I need to complete KYC?,Low,Open,Chat
+T0084,C0085,2026-10-05,Statement request,How do I download my account statement?,High,Resolved,Chat
+T0085,C0029,2026-11-12,Card security,I misplaced my card. How can I freeze it?,Medium,Pending,Chat
+T0086,C0041,2026-09-21,Password reset,I forgot my digital banking password. What should I do?,Low,Resolved,Email
+T0087,C0198,2026-09-16,Savings fees,What is the minimum balance for Smart Savings?,Low,Open,Chat
+T0088,C0144,2026-09-12,Savings fees,What is the minimum balance for Smart Savings?,High,Resolved,Phone
+T0089,C0167,2026-11-09,KYC verification,What documents do I need to complete KYC?,Medium,Resolved,Phone
+T0090,C0017,2026-09-12,Statement request,How do I download my account statement?,Medium,Open,Phone
+T0091,C0075,2026-11-18,Statement request,How do I download my account statement?,High,Resolved,Chat
+T0092,C0144,2026-10-19,Password reset,I forgot my digital banking password. What should I do?,Medium,Open,Chat
+T0093,C0059,2026-11-23,Password reset,I forgot my digital banking password. What should I do?,High,Pending,Email
+T0094,C0107,2026-11-04,Card security,I misplaced my card. How can I freeze it?,Low,Resolved,Chat
+T0095,C0145,2026-10-10,KYC verification,What documents do I need to complete KYC?,Medium,Open,Chat
+T0096,C0032,2026-10-06,Savings fees,What is the minimum balance for Smart Savings?,High,Pending,Chat
+T0097,C0182,2026-11-18,Statement request,How do I download my account statement?,Medium,Resolved,Chat
+T0098,C0002,2026-11-23,Loan inquiry,Please explain the personal loan eligibility requirements.,High,Resolved,Chat
+T0099,C0114,2026-10-14,Loan inquiry,Please explain the personal loan eligibility requirements.,Medium,Open,Email
+T0100,C0199,2026-11-15,Transfer failure,My mobile transfer failed. How can I check its status?,Low,Resolved,Chat
+T0101,C0199,2026-11-25,KYC verification,What documents do I need to complete KYC?,Medium,Resolved,Chat
+T0102,C0150,2026-10-09,Transfer failure,My mobile transfer failed. How can I check its status?,High,Resolved,Email
+T0103,C0188,2026-09-20,Transfer failure,My mobile transfer failed. How can I check its status?,High,Resolved,Chat
+T0104,C0079,2026-11-11,Password reset,I forgot my digital banking password. What should I do?,Medium,Open,Phone
+T0105,C0067,2026-09-16,KYC verification,What documents do I need to complete KYC?,High,Pending,Phone
+T0106,C0190,2026-09-15,Savings fees,What is the minimum balance for Smart Savings?,Low,Pending,Email
+T0107,C0165,2026-09-15,Savings fees,What is the minimum balance for Smart Savings?,Medium,Resolved,Email
+T0108,C0106,2026-10-09,Savings fees,What is the minimum balance for Smart Savings?,High,Pending,Chat
+T0109,C0188,2026-10-15,Card security,I misplaced my card. How can I freeze it?,High,Pending,Phone
+T0110,C0171,2026-10-30,Password reset,I forgot my digital banking password. What should I do?,High,Pending,Email
+T0111,C0180,2026-10-20,Loan inquiry,Please explain the personal loan eligibility requirements.,Low,Resolved,Phone
+T0112,C0037,2026-10-16,Password reset,I forgot my digital banking password. What should I do?,High,Resolved,Phone
+T0113,C0111,2026-09-03,Loan inquiry,Please explain the personal loan eligibility requirements.,Medium,Pending,Email
+T0114,C0083,2026-11-06,Statement request,How do I download my account statement?,High,Pending,Email
+T0115,C0163,2026-11-17,Savings fees,What is the minimum balance for Smart Savings?,Medium,Pending,Email
+T0116,C0006,2026-10-29,Password reset,I forgot my digital banking password. What should I do?,Low,Open,Chat
+T0117,C0016,2026-11-25,Card security,I misplaced my card. How can I freeze it?,Medium,Open,Email
+T0118,C0105,2026-09-04,Loan inquiry,Please explain the personal loan eligibility requirements.,Medium,Pending,Chat
+T0119,C0038,2026-09-30,KYC verification,What documents do I need to complete KYC?,Low,Pending,Email
+T0120,C0115,2026-09-18,Transfer failure,My mobile transfer failed. How can I check its status?,High,Resolved,Phone
+T0121,C0027,2026-10-05,Card security,I misplaced my card. How can I freeze it?,Medium,Open,Phone
+T0122,C0003,2026-10-09,KYC verification,What documents do I need to complete KYC?,Medium,Open,Phone
+T0123,C0041,2026-09-19,Card security,I misplaced my card. How can I freeze it?,High,Resolved,Email
+T0124,C0076,2026-11-04,Password reset,I forgot my digital banking password. What should I do?,High,Resolved,Phone
+T0125,C0125,2026-10-09,Loan inquiry,Please explain the personal loan eligibility requirements.,Medium,Pending,Email
+T0126,C0043,2026-10-05,Savings fees,What is the minimum balance for Smart Savings?,Low,Open,Phone
+T0127,C0080,2026-10-30,KYC verification,What documents do I need to complete KYC?,Low,Pending,Phone
+T0128,C0148,2026-11-22,Transfer failure,My mobile transfer failed. How can I check its status?,Medium,Resolved,Chat
+T0129,C0070,2026-09-30,Card security,I misplaced my card. How can I freeze it?,Low,Pending,Chat
+T0130,C0073,2026-10-12,Loan inquiry,Please explain the personal loan eligibility requirements.,Medium,Resolved,Email
+T0131,C0012,2026-09-04,Password reset,I forgot my digital banking password. What should I do?,Low,Pending,Phone
+T0132,C0101,2026-09-03,Loan inquiry,Please explain the personal loan eligibility requirements.,Low,Pending,Phone
+T0133,C0180,2026-10-17,Savings fees,What is the minimum balance for Smart Savings?,Low,Resolved,Email
+T0134,C0017,2026-10-31,Card security,I misplaced my card. How can I freeze it?,Medium,Open,Phone
+T0135,C0121,2026-11-02,Statement request,How do I download my account statement?,Low,Open,Email
+T0136,C0198,2026-09-05,Savings fees,What is the minimum balance for Smart Savings?,Low,Resolved,Chat
+T0137,C0113,2026-10-06,Card security,I misplaced my card. How can I freeze it?,Medium,Pending,Chat
+T0138,C0002,2026-10-20,Password reset,I forgot my digital banking password. What should I do?,Low,Resolved,Phone
+T0139,C0072,2026-11-10,Transfer failure,My mobile transfer failed. How can I check its status?,High,Resolved,Email
+T0140,C0106,2026-09-19,Password reset,I forgot my digital banking password. What should I do?,Medium,Open,Chat
+T0141,C0180,2026-11-09,Transfer failure,My mobile transfer failed. How can I check its status?,High,Resolved,Chat
+T0142,C0120,2026-09-21,Loan inquiry,Please explain the personal loan eligibility requirements.,High,Open,Chat
+T0143,C0018,2026-10-31,Statement request,How do I download my account statement?,High,Open,Chat
+T0144,C0058,2026-11-07,Card security,I misplaced my card. How can I freeze it?,Low,Open,Chat
+T0145,C0114,2026-09-20,Savings fees,What is the minimum balance for Smart Savings?,High,Resolved,Chat
+T0146,C0092,2026-10-19,KYC verification,What documents do I need to complete KYC?,Medium,Open,Chat
+T0147,C0081,2026-11-15,Loan inquiry,Please explain the personal loan eligibility requirements.,Low,Pending,Email
+T0148,C0090,2026-09-06,Password reset,I forgot my digital banking password. What should I do?,Medium,Pending,Email
+T0149,C0041,2026-09-12,KYC verification,What documents do I need to complete KYC?,Medium,Open,Phone
+T0150,C0137,2026-09-28,Card security,I misplaced my card. How can I freeze it?,Medium,Pending,Email
+T0151,C0198,2026-11-06,Transfer failure,My mobile transfer failed. How can I check its status?,Medium,Resolved,Phone
+T0152,C0179,2026-09-22,Statement request,How do I download my account statement?,High,Pending,Phone
+T0153,C0082,2026-09-20,Transfer failure,My mobile transfer failed. How can I check its status?,Medium,Resolved,Email
+T0154,C0103,2026-10-30,Savings fees,What is the minimum balance for Smart Savings?,Medium,Pending,Email
+T0155,C0099,2026-09-09,Loan inquiry,Please explain the personal loan eligibility requirements.,Low,Pending,Phone
+T0156,C0017,2026-10-15,KYC verification,What documents do I need to complete KYC?,Low,Pending,Phone
+T0157,C0194,2026-10-04,Savings fees,What is the minimum balance for Smart Savings?,High,Pending,Email
+T0158,C0150,2026-11-05,Savings fees,What is the minimum balance for Smart Savings?,Medium,Resolved,Chat
+T0159,C0086,2026-11-03,Statement request,How do I download my account statement?,Low,Open,Chat
+T0160,C0051,2026-10-27,Savings fees,What is the minimum balance for Smart Savings?,Medium,Pending,Phone
+T0161,C0006,2026-09-06,Password reset,I forgot my digital banking password. What should I do?,Low,Resolved,Chat
+T0162,C0177,2026-11-10,Card security,I misplaced my card. How can I freeze it?,Low,Open,Chat
+T0163,C0196,2026-11-19,Card security,I misplaced my card. How can I freeze it?,Medium,Pending,Phone
+T0164,C0020,2026-10-21,Card security,I misplaced my card. How can I freeze it?,Low,Resolved,Chat
+T0165,C0086,2026-10-30,Savings fees,What is the minimum balance for Smart Savings?,Low,Open,Email
+T0166,C0173,2026-10-28,Savings fees,What is the minimum balance for Smart Savings?,Medium,Open,Phone
+T0167,C0131,2026-11-18,Password reset,I forgot my digital banking password. What should I do?,Low,Open,Chat
+T0168,C0177,2026-11-17,Statement request,How do I download my account statement?,Low,Resolved,Phone
+T0169,C0019,2026-09-13,Card security,I misplaced my card. How can I freeze it?,High,Resolved,Chat
+T0170,C0199,2026-09-20,Loan inquiry,Please explain the personal loan eligibility requirements.,High,Resolved,Chat
+T0171,C0115,2026-10-23,Transfer failure,My mobile transfer failed. How can I check its status?,High,Resolved,Phone
+T0172,C0188,2026-11-15,Password reset,I forgot my digital banking password. What should I do?,Low,Pending,Phone
+T0173,C0125,2026-09-15,Loan inquiry,Please explain the personal loan eligibility requirements.,Low,Open,Phone
+T0174,C0134,2026-11-28,Loan inquiry,Please explain the personal loan eligibility requirements.,Medium,Resolved,Phone
+T0175,C0152,2026-09-14,Savings fees,What is the minimum balance for Smart Savings?,Low,Pending,Phone
+T0176,C0011,2026-09-22,Statement request,How do I download my account statement?,Low,Pending,Email
+T0177,C0056,2026-10-25,Transfer failure,My mobile transfer failed. How can I check its status?,High,Open,Chat
+T0178,C0142,2026-11-16,Loan inquiry,Please explain the personal loan eligibility requirements.,High,Resolved,Email
+T0179,C0097,2026-09-01,KYC verification,What documents do I need to complete KYC?,Low,Pending,Phone
+T0180,C0185,2026-09-07,Statement request,How do I download my account statement?,Medium,Resolved,Phone
+T0181,C0163,2026-11-07,Loan inquiry,Please explain the personal loan eligibility requirements.,Low,Open,Email
+T0182,C0106,2026-09-02,Loan inquiry,Please explain the personal loan eligibility requirements.,Medium,Resolved,Chat
+T0183,C0006,2026-11-13,Card security,I misplaced my card. How can I freeze it?,High,Open,Email
+T0184,C0111,2026-10-04,KYC verification,What documents do I need to complete KYC?,Medium,Pending,Email
+T0185,C0030,2026-11-11,Statement request,How do I download my account statement?,High,Resolved,Phone
+T0186,C0089,2026-09-19,Password reset,I forgot my digital banking password. What should I do?,High,Open,Chat
+T0187,C0041,2026-11-24,Savings fees,What is the minimum balance for Smart Savings?,Medium,Pending,Phone
+T0188,C0144,2026-10-28,Statement request,How do I download my account statement?,High,Resolved,Phone
+T0189,C0154,2026-11-21,KYC verification,What documents do I need to complete KYC?,Low,Pending,Email
+T0190,C0149,2026-11-11,Savings fees,What is the minimum balance for Smart Savings?,Low,Open,Email
+T0191,C0186,2026-10-28,Loan inquiry,Please explain the personal loan eligibility requirements.,High,Pending,Chat
+T0192,C0176,2026-10-16,Card security,I misplaced my card. How can I freeze it?,Medium,Resolved,Email
+T0193,C0108,2026-10-11,Savings fees,What is the minimum balance for Smart Savings?,Medium,Pending,Phone
+T0194,C0025,2026-11-03,Password reset,I forgot my digital banking password. What should I do?,Low,Pending,Phone
+T0195,C0089,2026-11-23,Statement request,How do I download my account statement?,Medium,Open,Phone
+T0196,C0173,2026-10-11,Statement request,How do I download my account statement?,Medium,Resolved,Email
+T0197,C0070,2026-10-16,Card security,I misplaced my card. How can I freeze it?,Low,Resolved,Chat
+T0198,C0186,2026-09-01,Transfer failure,My mobile transfer failed. How can I check its status?,High,Pending,Email
+T0199,C0034,2026-11-14,Savings fees,What is the minimum balance for Smart Savings?,Low,Open,Chat
+T0200,C0070,2026-09-21,Transfer failure,My mobile transfer failed. How can I check its status?,Medium,Pending,Chat
