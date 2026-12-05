@@ -1,0 +1,20 @@
+# The main pipeline for sdp_banking_pipleine
+
+resources:
+  pipelines:
+    sdp_banking_gold_pipleine_etl:
+      name: sdp_banking_gold_pipleine_etl
+      catalog: ${var.silver_catalog}
+      schema: ${var.silver_schema}
+      serverless: true
+      root_path: "../src/transformations/"
+
+      libraries:
+        - glob:
+            include: ../src/transformations/gold/**
+
+      environment:
+        dependencies:
+          # We include every dependency defined by pyproject.toml by defining an editable environment
+          # that points to the folder where pyproject.toml is deployed.
+          - --editable ${workspace.file_path}

@@ -1,0 +1,58 @@
+# This is a Declarative Automation Bundle definition for sdp_banking_pipleine.
+# See https://docs.databricks.com/dev-tools/bundles/index.html for documentation.
+bundle:
+  name: sdp_banking_pipleine
+  uuid: 120da4c8-97dc-45ef-b55f-491fb887480c
+
+include:
+  - resources/*.yml
+
+# Variable declarations. These variables are assigned in the dev/prod targets below.
+variables:
+  bronze_catalog:
+    description: The catalog to use in bronze layer
+  bronze_schema:
+    description: The schema to use in bronze layer
+  silver_catalog:
+    description: The catalog to use in bronze layer
+  silver_schema:
+    description: The schema to use in bronze layer
+
+targets:
+  test:
+    # The default target uses 'mode: development' to create a development copy.
+    # - Deployed resources get prefixed with '[dev my_user_name]'
+    # - Any job schedules and triggers are paused by default.
+    # See also https://docs.databricks.com/dev-tools/bundles/deployment-modes.html.
+    mode: development
+    default: true
+    workspace:
+      host: https://adb-7405613647608576.16.azuredatabricks.net?w=7405613647608576
+    variables:
+      bronze_catalog: dev_bronze_gaurav
+      bronze_schema: banking
+      silver_catalog: dev_silver_gaurav
+      silver_schema: banking
+  dev:
+    # The default target uses 'mode: development' to create a development copy.
+    # - Deployed resources get prefixed with '[dev my_user_name]'
+    # - Any job schedules and triggers are paused by default.
+    # See also https://docs.databricks.com/dev-tools/bundles/deployment-modes.html.
+    mode: development
+    workspace:
+      host: https://adb-7405613647608576.16.azuredatabricks.net?w=7405613647608576
+    variables:
+      bronze_catalog: dev_bronze
+      bronze_schema: banking
+  prod:
+    mode: production
+    workspace:
+      host: https://adb-7405613647608576.16.azuredatabricks.net?w=7405613647608576
+      # We explicitly deploy to /Workspace/Users/gaurav.thagunna@dlytica.com to make sure we only have a single copy.
+      root_path: /Workspace/Users/gaurav.thagunna@dlytica.com/.bundle/${bundle.name}/${bundle.target}
+    variables:
+      bronze_catalog: bronze
+      bronze_schema: banking
+    permissions:
+      - user_name: gaurav.thagunna@dlytica.com
+        level: CAN_MANAGE
