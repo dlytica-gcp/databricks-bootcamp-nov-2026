@@ -56,7 +56,7 @@ jobs:
 
       # Deploy the bundle to the "prod" target as defined
       # in the bundle's settings file.
-      - run: databricks bundle run erke_orchestration_job 
+      - run: databricks bundle run banking_etl_job 
         working-directory: bundle/
         env:
           DATABRICKS_TOKEN: ${{ secrets.SP_TOKEN_PROD }}
