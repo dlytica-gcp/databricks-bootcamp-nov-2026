@@ -64,7 +64,7 @@ targets:
   prod:
     mode: production
     workspace:
-      host: https://adb-7405613647608576.16.azuredatabricks.net?w=7405613647608576
+      host: https://dbc-790b2cf6-7aff.cloud.databricks.com/
       # We explicitly deploy to /Workspace/Users/gaurav.thagunna@dlytica.com to make sure we only have a single copy.
       root_path: /Workspace/Users/gauravthagunna64@gmail.com/.bundle/${bundle.name}/${bundle.target}
     variables:
