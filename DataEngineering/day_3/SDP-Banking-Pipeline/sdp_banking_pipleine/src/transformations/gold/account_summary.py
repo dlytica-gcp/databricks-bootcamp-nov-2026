@@ -3,6 +3,7 @@ from pyspark.sql import functions as F
 
 # Gold target location from pipeline configuration (gold_catalog / gold_schema).
 GOLD = f"{spark.conf.get('gold_catalog')}.{spark.conf.get('gold_schema')}"
+SILVER = f"{spark.conf.get('silver_catalog')}.{spark.conf.get('silver_schema')}"
 
 # Gold report: one row per account with balance (account currency and NPR) and
 # successful-transaction activity. Balances in foreign currency use the latest mid rate.
@@ -13,10 +14,10 @@ GOLD = f"{spark.conf.get('gold_catalog')}.{spark.conf.get('gold_schema')}"
     comment="Per-account balance (NPR) and successful transaction activity with customer, product and branch attributes.",
 )
 def account_summary():
-    accounts = spark.read.table("accounts")
+    accounts = spark.read.table(f"{SILVER}.accounts")
 
     latest_fx = (
-        spark.read.table("exchange_rates")
+        spark.read.table(f"{SILVER}.exchange_rates")
         .groupBy("currency_code")
         .agg(F.max_by("mid_rate_per_unit", "rate_date").alias("latest_fx_rate"))
     )
@@ -36,16 +37,16 @@ def account_summary():
     )
 
     customers = (
-        spark.read.table("customers")
+        spark.read.table(f"{SILVER}.customers")
         .filter("__END_AT IS NULL")
         .select("customer_id", F.col("full_name").alias("customer_name"), "customer_type", "customer_segment")
     )
     products = (
-        spark.read.table("products")
+        spark.read.table(f"{SILVER}.products")
         .filter("__END_AT IS NULL")
         .select("product_id", "product_name", "product_type", F.col("interest_rate").alias("current_interest_rate"))
     )
-    branches = spark.read.table("branches").select("branch_id", "branch_name", "province")
+    branches = spark.read.table(f"{SILVER}.branches").select("branch_id", "branch_name", "province")
 
     fx = F.when(F.col("currency") == "NPR", F.lit(1.0)).otherwise(F.col("latest_fx_rate"))
 

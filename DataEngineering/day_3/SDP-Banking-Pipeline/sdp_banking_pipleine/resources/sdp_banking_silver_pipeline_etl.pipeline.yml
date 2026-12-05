@@ -2,8 +2,8 @@
 
 resources:
   pipelines:
-    sdp_banking_silver_pipleine_etl:
-      name: sdp_banking_silver_pipleine_etl
+    sdp_banking_silver_pipeline_etl:
+      name: sdp_banking_silver_pipeline_etl
       catalog: ${var.silver_catalog}
       schema: ${var.silver_schema}
       serverless: true

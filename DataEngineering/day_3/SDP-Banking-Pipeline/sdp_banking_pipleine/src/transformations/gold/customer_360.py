@@ -3,6 +3,7 @@ from pyspark.sql import functions as F
 
 # Gold target location from pipeline configuration (gold_catalog / gold_schema).
 GOLD = f"{spark.conf.get('gold_catalog')}.{spark.conf.get('gold_schema')}"
+SILVER = f"{spark.conf.get('silver_catalog')}.{spark.conf.get('silver_schema')}"
 
 # Gold report: one row per current customer combining profile, deposits, loans and
 # repayment behaviour. Sensitive IDs (citizenship_no, pan_no) are intentionally excluded.
@@ -13,7 +14,7 @@ GOLD = f"{spark.conf.get('gold_catalog')}.{spark.conf.get('gold_schema')}"
     comment="Customer 360: current profile, deposit holdings (NPR), loan exposure and repayment behaviour.",
 )
 def customer_360():
-    customers = spark.read.table("customers").filter("__END_AT IS NULL")
+    customers = spark.read.table(f"{SILVER}.customers").filter("__END_AT IS NULL")
 
     deposits = (
         spark.read.table(f"{GOLD}.account_summary")
@@ -31,7 +32,7 @@ def customer_360():
         )
     )
 
-    loans = spark.read.table("loans")
+    loans = spark.read.table(f"{SILVER}.loans")
     loan_stats = loans.groupBy("customer_id").agg(
         F.count("*").alias("total_loans"),
         F.count(F.when(F.col("status").isin("ACTIVE", "OVERDUE"), 1)).alias("open_loans"),
@@ -41,7 +42,7 @@ def customer_360():
     )
 
     repay_stats = (
-        spark.read.table("loan_repayments")
+        spark.read.table(f"{SILVER}.loan_repayments")
         .join(loans.select("loan_id", "customer_id"), "loan_id", "inner")
         .groupBy("customer_id")
         .agg(

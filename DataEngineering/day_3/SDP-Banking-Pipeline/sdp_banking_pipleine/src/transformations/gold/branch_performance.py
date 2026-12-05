@@ -3,6 +3,7 @@ from pyspark.sql import functions as F
 
 # Gold target location from pipeline configuration (gold_catalog / gold_schema).
 GOLD = f"{spark.conf.get('gold_catalog')}.{spark.conf.get('gold_schema')}"
+SILVER = f"{spark.conf.get('silver_catalog')}.{spark.conf.get('silver_schema')}"
 
 # Gold report: one row per branch with deposit base, loan book and successful
 # transaction volume (attributed via the account's home branch).
@@ -13,7 +14,7 @@ GOLD = f"{spark.conf.get('gold_catalog')}.{spark.conf.get('gold_schema')}"
     comment="Per-branch deposits (NPR), loan book, overdue exposure and transaction volume.",
 )
 def branch_performance():
-    branches = spark.read.table("branches")
+    branches = spark.read.table(f"{SILVER}.branches")
 
     deposits = (
         spark.read.table(f"{GOLD}.account_summary")
@@ -28,7 +29,7 @@ def branch_performance():
     )
 
     loan_stats = (
-        spark.read.table("loans")
+        spark.read.table(f"{SILVER}.loans")
         .groupBy("branch_id")
         .agg(
             F.count("*").alias("total_loans"),

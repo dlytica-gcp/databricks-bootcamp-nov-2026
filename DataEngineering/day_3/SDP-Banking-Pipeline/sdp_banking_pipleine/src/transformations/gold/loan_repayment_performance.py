@@ -3,6 +3,8 @@ from pyspark.sql import functions as F
 
 # Gold target location from pipeline configuration (gold_catalog / gold_schema).
 GOLD = f"{spark.conf.get('gold_catalog')}.{spark.conf.get('gold_schema')}"
+SILVER = f"{spark.conf.get('silver_catalog')}.{spark.conf.get('silver_schema')}"
+
 
 # Gold report: one row per loan with EMI repayment behaviour.
 # arrears_npr = EMIs due minus principal+interest actually paid (floored at 0; penalties excluded).
@@ -13,14 +15,14 @@ GOLD = f"{spark.conf.get('gold_catalog')}.{spark.conf.get('gold_schema')}"
     comment="Per-loan EMI performance: installments by status, on-time rate, collections and arrears (NPR).",
 )
 def loan_repayment_performance():
-    loans = spark.read.table("loans")
+    loans = spark.read.table(f"{SILVER}.loans")
     customers = (
-        spark.read.table("customers")
+        spark.read.table(f"{SILVER}.customers")
         .filter("__END_AT IS NULL")
         .select("customer_id", F.col("full_name").alias("customer_name"), "customer_segment")
     )
     products = (
-        spark.read.table("products")
+        spark.read.table(f"{SILVER}.products")
         .filter("__END_AT IS NULL")
         .select("product_id", "product_name", "product_type")
     )
@@ -29,7 +31,7 @@ def loan_repayment_performance():
         return F.sum(F.col(c).cast("decimal(18,2)"))
 
     repay = (
-        spark.read.table("loan_repayments")
+        spark.read.table(f"{SILVER}.loan_repayments")
         .groupBy("loan_id")
         .agg(
             F.count("*").alias("installments_due"),

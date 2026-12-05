@@ -3,6 +3,8 @@ from pyspark.sql import functions as F
 
 # Gold target location from pipeline configuration (gold_catalog / gold_schema).
 GOLD = f"{spark.conf.get('gold_catalog')}.{spark.conf.get('gold_schema')}"
+SILVER = f"{spark.conf.get('silver_catalog')}.{spark.conf.get('silver_schema')}"
+
 
 # Gold fact: one row per transaction (all statuses), enriched with account / customer /
 # product / branch attributes and converted to NPR.
@@ -17,8 +19,8 @@ GOLD = f"{spark.conf.get('gold_catalog')}.{spark.conf.get('gold_schema')}"
     cluster_by=["txn_date"],
 )
 def fact_transactions_npr():
-    txns = spark.read.table("transactions")
-    rates = spark.read.table("exchange_rates").select("currency_code", "rate_date", "mid_rate_per_unit")
+    txns = spark.read.table(f"{SILVER}.transactions")
+    rates = spark.read.table(f"{SILVER}.exchange_rates").select("currency_code", "rate_date", "mid_rate_per_unit")
 
     # As-of FX rate per non-NPR transaction.
     fx = (
@@ -36,7 +38,7 @@ def fact_transactions_npr():
         )
     )
 
-    accounts = spark.read.table("accounts").select(
+    accounts = spark.read.table(f"{SILVER}.accounts").select(
         "account_id",
         "customer_id",
         "product_id",
@@ -45,7 +47,7 @@ def fact_transactions_npr():
         F.lit(True).alias("_account_found"),
     )
     customers = (
-        spark.read.table("customers")
+        spark.read.table(f"{SILVER}.customers")
         .filter("__END_AT IS NULL")
         .select(
             "customer_id",
@@ -55,11 +57,11 @@ def fact_transactions_npr():
         )
     )
     products = (
-        spark.read.table("products")
+        spark.read.table(f"{SILVER}.products")
         .filter("__END_AT IS NULL")
         .select("product_id", "product_name", "product_type")
     )
-    branches = spark.read.table("branches").select("branch_id", "branch_name", "province")
+    branches = spark.read.table(f"{SILVER}.branches").select("branch_id", "branch_name", "province")
 
     fx_rate_to_npr = F.when(F.col("currency") == "NPR", F.lit(1.0)).otherwise(F.col("fx_rate"))
     amount_npr = F.round(F.col("amount") * fx_rate_to_npr, 2).cast("decimal(18,2)")

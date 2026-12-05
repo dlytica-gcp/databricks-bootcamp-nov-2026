@@ -2,12 +2,18 @@
 
 resources:
   pipelines:
-    sdp_banking_gold_pipleine_etl:
-      name: sdp_banking_gold_pipleine_etl
-      catalog: ${var.silver_catalog}
-      schema: ${var.silver_schema}
+    sdp_banking_gold_pipeline_etl:
+      name: sdp_banking_gold_pipeline_etl
+      catalog: ${var.gold_catalog}
+      schema: ${var.gold_schema}
       serverless: true
       root_path: "../src/transformations/"
+
+      configuration:
+        silver_catalog : ${var.silver_catalog}
+        silver_schema : ${var.silver_schema}
+        gold_catalog : ${var.gold_catalog}
+        gold_schema : ${var.gold_schema}
 
       libraries:
         - glob:

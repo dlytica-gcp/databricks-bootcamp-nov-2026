@@ -3,6 +3,7 @@ from pyspark.sql import functions as F
 
 # Gold target location from pipeline configuration (gold_catalog / gold_schema).
 GOLD = f"{spark.conf.get('gold_catalog')}.{spark.conf.get('gold_schema')}"
+SILVER = f"{spark.conf.get('silver_catalog')}.{spark.conf.get('silver_schema')}"
 
 # Gold report: one row per product (current version) with deposit and loan uptake,
 # plus rate-change history from the SCD Type 2 products table.
@@ -13,7 +14,7 @@ GOLD = f"{spark.conf.get('gold_catalog')}.{spark.conf.get('gold_schema')}"
     comment="Per-product uptake: accounts and balances (NPR) for deposits, loans and outstanding for lending, rate history.",
 )
 def product_summary():
-    all_versions = spark.read.table("products")
+    all_versions = spark.read.table(f"{SILVER}.products")
     current = all_versions.filter("__END_AT IS NULL")
 
     history = all_versions.groupBy("product_id").agg(
@@ -34,7 +35,7 @@ def product_summary():
     )
 
     lending = (
-        spark.read.table("loans")
+        spark.read.table(f"{SILVER}.loans")
         .groupBy("product_id")
         .agg(
             F.count("*").alias("loan_count"),

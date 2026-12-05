@@ -3,6 +3,8 @@ from pyspark.sql import functions as F
 
 # Gold target location from pipeline configuration (gold_catalog / gold_schema).
 GOLD = f"{spark.conf.get('gold_catalog')}.{spark.conf.get('gold_schema')}"
+SILVER = f"{spark.conf.get('silver_catalog')}.{spark.conf.get('silver_schema')}"
+
 
 # Gold report: loan book by product, loan status and branch.
 
@@ -12,13 +14,13 @@ GOLD = f"{spark.conf.get('gold_catalog')}.{spark.conf.get('gold_schema')}"
     comment="Loan portfolio by product, loan status and branch: counts, sanctioned/outstanding (NPR) and rates.",
 )
 def loan_portfolio_summary():
-    loans = spark.read.table("loans")
+    loans = spark.read.table(f"{SILVER}.loans")
     products = (
-        spark.read.table("products")
+        spark.read.table(f"{SILVER}.products")
         .filter("__END_AT IS NULL")
         .select("product_id", "product_name", "product_type")
     )
-    branches = spark.read.table("branches").select("branch_id", "branch_name", "province")
+    branches = spark.read.table(f"{SILVER}.branches").select("branch_id", "branch_name", "province")
 
     outstanding = F.col("outstanding_principal").cast("decimal(18,2)")
 
