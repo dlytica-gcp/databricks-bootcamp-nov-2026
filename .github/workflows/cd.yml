@@ -1,6 +1,5 @@
 name: CD To Prod
 
-# Manual trigger only, with a typed confirmation phrase
 on:
   workflow_dispatch:
     inputs:
@@ -8,22 +7,25 @@ on:
         description: 'Type "DEPLOY PROD" (exact, case-sensitive) to proceed'
         required: true
 
+env:
+  PROJECT_DIR: DataEngineering/day_3/SDP-Banking-Pipeline/sdp_banking_pipleine
+
 jobs:
   deploy:
     name: 'Deploy bundle to Prod'
     runs-on: ubuntu-latest
-    # Only allow prod deploys from main, even if someone triggers it from another branch
     if: github.ref == 'refs/heads/main'
-    # Add required reviewers on this environment for an extra approval gate
     environment: prod
     defaults:
       run:
-        working-directory: DataEngineering/day_3/SDP-Banking-Pipeline/sdp_banking_pipleine
+        working-directory: ${{ env.PROJECT_DIR }}
     env:
       DATABRICKS_TOKEN: ${{ secrets.SP_TOKEN_PROD }}
       DATABRICKS_BUNDLE_TARGET: prod
 
     steps:
+      - uses: actions/checkout@v4
+
       - name: Verify confirmation phrase
         env:
           CONFIRM: ${{ github.event.inputs.confirm }}
@@ -33,8 +35,6 @@ jobs:
             exit 1
           fi
           echo "Confirmed. Proceeding with prod deployment."
-
-      - uses: actions/checkout@v4
 
       - uses: databricks/setup-cli@main
 
@@ -51,7 +51,7 @@ jobs:
     environment: prod
     defaults:
       run:
-        working-directory: DataEngineering/day_3/SDP-Banking-Pipeline/sdp_banking_pipleine
+        working-directory: ${{ env.PROJECT_DIR }}
     env:
       DATABRICKS_TOKEN: ${{ secrets.SP_TOKEN_PROD }}
       DATABRICKS_BUNDLE_TARGET: prod
