@@ -1,0 +1,201 @@
+customer_id,full_name,customer_type,gender,date_of_birth,citizenship_no,pan_no,mobile_no,email,province,district,city,occupation,customer_segment,kyc_status,onboarding_date,updated_at
+C00001,Prakash Chaudhary,INDIVIDUAL,Female,1958-08-01,30-55-70-46421,919795579,+977-9858181396,prakash.chaudhary1@example.com,Lumbini,Dang,Ghorahi,Foreign Employment,Priority,Verified,2023-09-15,2023-09-15 10:00:00
+C00002,Anita Bhandari,INDIVIDUAL,Male,1984-04-20,90-47-78-35203,149203558,+977-9841244663,,Lumbini,Rupandehi,Butwal,Engineer,Retail,Verified,2025-01-05,2025-01-05 10:00:00
+C00003,Sabina Khadka,INDIVIDUAL,Male,1981-12-14,99-10-79-93227,882893941,+977-9895899313,sabina.khadka3@example.com,Gandaki,Kaski,Pokhara,Engineer,Retail,Verified,2020-10-28,2020-10-28 10:00:00
+C00004,Sandeep Gurung,INDIVIDUAL,Female,1993-12-28,44-09-66-84341,,+977-9896282117,sandeep.gurung4@example.com,Koshi,Sunsari,Dharan,Foreign Employment,Retail,Verified,2021-07-27,2021-07-27 10:00:00
+C00005,Rajesh Rana,INDIVIDUAL,Female,1993-10-31,56-29-64-76784,911514914,+977-9831472420,rajesh.rana5@example.com,Lumbini,Dang,Ghorahi,Businessperson,Retail,Verified,2025-01-16,2025-01-16 10:00:00
+C00006,Chaudhary Construction Pvt. Ltd.,BUSINESS,,,,694021782,+977-9825374874,info6@example.com,Gandaki,Baglung,Baglung,Business,Corporate,Verified,2025-09-06,2025-09-06 10:00:00
+C00007,Anita Magar,INDIVIDUAL,Male,1998-09-15,10-34-76-33416,214257751,+977-9836697396,anita.magar7@example.com,Sudurpashchim,Kailali,Dhangadhi,Student,Retail,Verified,2022-10-25,2022-10-25 10:00:00
+C00008,Sarita Basnet,INDIVIDUAL,Female,1968-01-14,56-40-67-17592,709194872,9819289546,sarita.basnet8@example.com,Lumbini,Banke,Nepalgunj,Teacher,Priority,Verified,2019-01-03,2019-01-03 10:00:00
+C00009,Joshi Hydropower Pvt. Ltd.,BUSINESS,,,,384602384,9838427073,info9@example.com,Sudurpashchim,Kanchanpur,Bhimdatta,Business,SME,Verified,2024-04-30,2024-04-30 10:00:00
+C00010,Laxmi Dahal,INDIVIDUAL,Male,2004-06-07,67-16-67-39451,122585366,+977-9810965138,laxmi.dahal10@example.com,bagmati,Chitwan,Bharatpur,Software Developer,Retail,Verified,2023-06-23,2023-06-23 10:00:00
+C00011,Bikash Mishra,INDIVIDUAL,Male,2001-07-20,37-70-64-84847,360916298,+977-9823009833,bikash.mishra11@example.com,Koshi,Sunsari,Dharan,Doctor,Retail,Verified,2022-09-15,2022-09-15 10:00:00
+C00012,Krishna Dahal,INDIVIDUAL,Male,1994-02-14,53-14-67-35112,581695135,+977-9843528453,krishna.dahal12@example.com,Koshi,Sunsari,Dharan,Farmer,Retail,Verified,2026-07-21,2026-07-21 10:00:00
+C00013,Sita Dahal,INDIVIDUAL,Other,1959-04-29,21-31-65-63269,329509408,9810289289,sita.dahal13@example.com,Lumbini,Dang,Ghorahi,Government Employee,Retail,Verified,2020-02-06,2020-02-06 10:00:00
+C00014,Gita Bista,INDIVIDUAL,Female,2001-08-30,29-25-69-38534,,+977-9852091325,gita.bista14@example.com,Lumbini,Rupandehi,Butwal,Software Developer,Retail,Verified,2022-03-14,2022-03-14 10:00:00
+C00015,Sita Mishra,INDIVIDUAL,Male,1974-09-03,18-77-62-98501,,+977-9843046464,,Lumbini,Banke,Nepalgunj,Government Employee,Priority,Verified,2020-10-06,2020-10-06 10:00:00
+C00016,Neupane Trading Concern Pvt. Ltd.,BUSINESS,,,,379995032,+977-9842035886,info16@example.com,Sudurpashchim,Kanchanpur,Bhimdatta,Business,SME,Verified,2025-07-18,2025-07-18 10:00:00
+C00017,Bimala Subedi,INDIVIDUAL,Female,1958-11-02,68-73-63-19602,643189555,+977-9819233013,bimala.subedi17@example.com,Lumbini,Rupandehi,Butwal,Student,Priority,Verified,2022-07-19,2022-07-19 10:00:00
+C00018,Sarita Dahal,INDIVIDUAL,Female,1984-11-10,94-14-64-44664,214929002,+977-9838270233,sarita.dahal18@example.com,Lumbini,Dang,Ghorahi,Shopkeeper,Retail,Verified,2022-05-24,2022-05-24 10:00:00
+C00019,Pooja Tamang,INDIVIDUAL,Female,1962-07-23,21-55-68-15778,927982963,+977-9869302158,pooja.tamang19@example.com,Bagmati,Bhaktapur,Bhaktapur,Farmer,Retail,Verified,2024-09-01,2024-09-01 10:00:00
+C00020,Joshi Traders Pvt. Ltd.,BUSINESS,,,,996139578,+977-9867684996,info20@example.com,Koshi,Jhapa,Birtamod,Business,SME,Verified,2020-09-02,2020-09-02 10:00:00
+C00021,Sunita Shah,INDIVIDUAL,Male,1967-03-23,55-72-73-91351,354194771,+977-9865337219,,Koshi,Sunsari,Dharan,Farmer,Retail,Verified,2023-01-05,2023-01-05 10:00:00
+C00022,Rina Rana,INDIVIDUAL,Female,1981-12-08,30-14-72-15075,,+977-9856930359,,Gandaki,Gorkha,Gorkha,Engineer,Retail,Verified,2026-07-06,2026-07-06 10:00:00
+C00023,Sunita Bhandari,INDIVIDUAL,Male,1964-03-24,45-45-80-76768,675757257,+977-9845059710,sunita.bhandari23@example.com,koshi,Morang,Biratnagar,Foreign Employment,Retail,Expired,2026-05-27,2026-05-27 10:00:00
+C00024,Gita Khadka,INDIVIDUAL,Female,1986-02-21,65-66-63-60488,,+977-9810226999,gita.khadka24@example.com,Madhesh,Dhanusha,Janakpur,Engineer,Retail,Pending,2025-09-09,2025-09-09 10:00:00
+C00025,Sabina Limbu,INDIVIDUAL,Male,1987-08-16,89-41-63-49363,816070802,+977-9884411983,sabina.limbu25@example.com,Sudurpashchim,Kanchanpur,Bhimdatta,Government Employee,Retail,Verified,2021-03-18,2021-03-18 10:00:00
+C00026,Sarita Neupane,INDIVIDUAL,Male,1958-01-14,48-37-66-66346,751397897,+977-9838682516,sarita.neupane26@example.com,Sudurpashchim,Kanchanpur,Bhimdatta,Foreign Employment,Retail,Verified,2020-12-13,2020-12-13 10:00:00
+C00027,Bikash Magar,INDIVIDUAL,Female,1988-01-27,21-31-69-39444,,+977-9873771720,bikash.magar27@example.com,Madhesh,Saptari,Rajbiraj,Farmer,Priority,Verified,2026-05-22,2026-05-22 10:00:00
+C00028,Sunita Bista,INDIVIDUAL,Female,2002-05-09,61-32-64-95990,906341966,+977-9879519112,sunita.bista28@example.com,Sudurpashchim,Kailali,Dhangadhi,Teacher,Retail,Verified,2025-06-15,2025-06-15 10:00:00
+C00029,Rohan Chaudhary,INDIVIDUAL,Female,1986-06-20,66-65-73-81810,270894498,+977-9895585469,,Madhesh,Dhanusha,Janakpur,Doctor,Retail,Verified,2024-02-13,2024-02-13 10:00:00
+C00030,Suresh Thapa,INDIVIDUAL,Female,1979-01-14,44-43-70-80798,261953189,+977-9838716269,suresh.thapa30@example.com,Bagmati,Lalitpur,Lalitpur,Engineer,Retail,Verified,2022-01-29,2022-01-29 10:00:00
+C00031,Sunita Limbu,INDIVIDUAL,Male,1959-10-03,83-49-75-10772,,+977-9866240084,,GANDAKI,Gorkha,Gorkha,Student,Retail,Verified,2019-09-13,2019-09-13 10:00:00
+C00032,Prakash Tamang,INDIVIDUAL,Male,1960-08-09,59-44-72-31632,,+977-9862884503,prakash.tamang32@example.com,Bagmati,Lalitpur,Lalitpur,Farmer,Retail,Verified,2024-06-22,2024-06-22 10:00:00
+C00033,Chaudhary Hydropower Pvt. Ltd.,BUSINESS,,,,153992714,+977-9871028710,info33@example.com,Gandaki,Gorkha,Gorkha,Business,SME,Verified,2020-07-09,2020-07-09 10:00:00
+C00034,Sandeep Thapa,INDIVIDUAL,Male,2006-05-24,16-45-67-95215,799816232,+977-9836757737,,Gandaki,Gorkha,Gorkha,Businessperson,Retail,Verified,2021-10-30,2021-10-30 10:00:00
+C00035,Anita Neupane,INDIVIDUAL,Female,1999-09-21,99-33-71-31992,903079055,+977-9851746937,anita.neupane35@example.com,Lumbini,Rupandehi,Bhairahawa,Teacher,Retail,Verified,2026-07-05,2026-07-05 10:00:00
+C00036,Dipak Bista,INDIVIDUAL,Male,1979-10-15,23-39-79-25866,707665448,+977-9859737181,dipak.bista36@example.com,Sudurpashchim Province,Kanchanpur,Bhimdatta,Businessperson,Retail,Verified,2023-03-18,2023-03-18 10:00:00
+C00037,Rai Suppliers Pvt. Ltd.,BUSINESS,,,,488896443,+977-9830534124,,Gandaki,Gorkha,Gorkha,Business,SME,Verified,2024-06-30,2024-06-30 10:00:00
+C00038,Anju Joshi,INDIVIDUAL,Female,1999-09-15,65-76-68-52245,,+977-9872372114,anju.joshi38@example.com,Bagmati,Bhaktapur,Bhaktapur,Teacher,Retail,Verified,2025-11-27,2025-11-27 10:00:00
+C00039,Maya Yadav,INDIVIDUAL,Male,1981-03-06,53-36-79-46211,654724287,+977-9875575808,maya.yadav39@example.com,lumbini,Rupandehi,Bhairahawa,Engineer,Priority,Verified,2022-08-24,2022-08-24 10:00:00
+C00040,Anju Sharma,INDIVIDUAL,Male,1977-11-18,61-32-69-97026,608159580,+977-9883871890,anju.sharma40@example.com,Lumbini,Rupandehi,Bhairahawa,Shopkeeper,Retail,Verified,2024-01-10,2024-01-10 10:00:00
+C00041,Anita Rana,INDIVIDUAL,Male,1968-09-22,78-24-66-38361,396889215,9847983442,anita.rana41@example.com,Bagmati,Bhaktapur,Bhaktapur,Software Developer,Retail,Pending,2021-08-02,2021-08-02 10:00:00
+C00042,Kamala Sharma,INDIVIDUAL,Female,1969-05-10,45-06-61-82529,235591568,+977-9848163378,kamala.sharma42@example.com,Gandaki,Kaski,Pokhara,Doctor,Priority,Verified,2021-01-04,2021-01-04 10:00:00
+C00043,Rina Yadav,INDIVIDUAL,Male,1963-11-12,61-63-62-85631,157562304,+977-9850780112,rina.yadav43@example.com,KOSHI,Sunsari,Dharan,Farmer,Priority,Verified,2021-10-31,2021-10-31 10:00:00
+C00044,Sarita Koirala,INDIVIDUAL,Male,2004-11-18,58-58-74-48974,,9891823275,sarita.koirala44@example.com,gandaki,Gorkha,Gorkha,Government Employee,Retail,Verified,2025-10-19,2025-10-19 10:00:00
+C00045,Rajesh Shah,INDIVIDUAL,Male,1979-07-09,32-71-62-30517,583724666,+977-9848668783,rajesh.shah45@example.com,Sudurpashchim,Kailali,Dhangadhi,Software Developer,Retail,Verified,2021-05-14,2021-05-14 10:00:00
+C00046,Bimala Tamang,INDIVIDUAL,Female,1975-10-01,64-15-77-39466,385220694,+977-9851286958,bimala.tamang46@example.com,Sudurpashchim,Kanchanpur,Bhimdatta,Farmer,Priority,Pending,2021-08-14,2021-08-14 10:00:00
+C00047,Suresh Bista,INDIVIDUAL,Male,1994-02-10,44-65-77-74722,742136977,+977-9891029073,suresh.bista47@example.com,Lumbini,Rupandehi,Butwal,Businessperson,Retail,Verified,2020-05-24,2020-05-24 10:00:00
+C00048,Aarav Subedi,INDIVIDUAL,Female,1982-03-07,83-06-65-71669,574840200,+977-9895199362,aarav.subedi48@example.com,Karnali,Surkhet,Birendranagar,Student,Retail,Expired,2025-08-01,2025-08-01 10:00:00
+C00049,Binod Shah,INDIVIDUAL,Male,1972-06-05,52-53-75-47777,529982328,+977-9843876400,binod.shah49@example.com,Gandaki,Gorkha,Gorkha,Shopkeeper,Priority,Expired,2022-09-27,2022-09-27 10:00:00
+C00050,Laxmi Joshi,INDIVIDUAL,Male,1962-11-12,34-67-71-91609,771527524,+977-9883715012,laxmi.joshi50@example.com,Lumbini,Banke,Nepalgunj,Doctor,Retail,Verified,2019-01-05,2019-01-05 10:00:00
+C00051,Aarav Dahal,INDIVIDUAL,Female,1979-06-21,30-40-77-11792,200082623,9871934487,,Lumbini,Rupandehi,Bhairahawa,Engineer,Retail,Verified,2020-05-12,2020-05-12 10:00:00
+C00052,Ganesh Tamang,INDIVIDUAL,Male,2001-04-15,70-32-74-82255,304666325,+977-9819369750,,Bagmati,Chitwan,Bharatpur,Software Developer,Retail,Verified,2024-09-15,2024-09-15 10:00:00
+C00053,Sandeep Sharma,INDIVIDUAL,Male,1984-10-14,85-75-75-29476,620057604,+977-9860628276,,Lumbini,Banke,Nepalgunj,Foreign Employment,Retail,Verified,2021-12-30,2021-12-30 10:00:00
+C00054,Dipak Poudel,INDIVIDUAL,Female,1994-11-08,15-41-75-59968,812630453,9877416376,dipak.poudel54@example.com,Bagmati,Lalitpur,Lalitpur,Farmer,Retail,Verified,2025-05-31,2025-05-31 10:00:00
+C00055,Mishra Hospitality Pvt. Ltd.,BUSINESS,,,,116479358,9897883261,info55@example.com,Lumbini,Rupandehi,Butwal,Business,Corporate,Verified,2020-02-13,2020-02-13 10:00:00
+C00056,Sarita Bista,INDIVIDUAL,Male,1965-03-16,52-69-72-51505,915401487,+977-9819183277,sarita.bista56@example.com,Bagmati,Bhaktapur,Bhaktapur,Doctor,Retail,Verified,2022-10-18,2022-10-18 10:00:00
+C00057,Gita Rai,INDIVIDUAL,Female,1967-01-07,66-22-69-13794,954852540,+977-9829538047,gita.rai57@example.com,Bagmati,Lalitpur,Lalitpur,Businessperson,Retail,Verified,2020-01-06,2020-01-06 10:00:00
+C00058,Maya Thapa,INDIVIDUAL,Female,1992-04-27,89-31-75-86435,595155950,9872445234,maya.thapa58@example.com,Madhesh,Saptari,Rajbiraj,Student,Retail,Verified,2020-11-27,2020-11-27 10:00:00
+C00059,Bishal Magar,INDIVIDUAL,Female,1996-01-25,98-33-74-49599,513061224,+977-9858178682,bishal.magar59@example.com,Lumbini,Rupandehi,Butwal,Doctor,Priority,Expired,2022-11-16,2022-11-16 10:00:00
+C00060,Rajesh Sharma,INDIVIDUAL,Female,1962-05-27,87-64-69-40162,478301747,+977-9898473848,rajesh.sharma60@example.com,Sudurpashchim,Kanchanpur,Bhimdatta,Engineer,Retail,Verified,2023-06-10,2023-06-10 10:00:00
+C00061,Gurung Construction Pvt. Ltd.,BUSINESS,,,,946764061,+977-9827637794,info61@example.com,Sudurpashchim,Kailali,Dhangadhi,Business,SME,Verified,2026-04-01,2026-04-01 10:00:00
+C00062,Rohan Joshi,INDIVIDUAL,Female,1990-10-28,77-65-68-31567,985503942,+977-9855461591,rohan.joshi62@example.com,Madhesh,Saptari,Rajbiraj,Doctor,Retail,Verified,2021-04-02,2021-04-02 10:00:00
+C00063,Rana Suppliers Pvt. Ltd.,BUSINESS,,,,963919401,+977-9862958901,info63@example.com,Bagmati,Lalitpur,Lalitpur,Business,SME,Verified,2026-08-02,2026-08-02 10:00:00
+C00064,Rajesh Neupane,INDIVIDUAL,Male,1991-04-30,23-30-75-13280,702806585,+977-9818484847,rajesh.neupane64@example.com,Sudurpashchim,Kanchanpur,Bhimdatta,Foreign Employment,Retail,Verified,2026-07-16,2026-07-16 10:00:00
+C00065,Anita Karki,INDIVIDUAL,Male,1961-05-04,48-64-63-22739,677186272,+977-9882503409,anita.karki65@example.com,Sudurpashchim,Kailali,Dhangadhi,Farmer,Retail,Verified,2023-07-31,2023-07-31 10:00:00
+C00066,Anita Yadav,INDIVIDUAL,Female,1983-02-05,14-48-66-68115,353524015,9883076970,anita.yadav66@example.com,gandaki,Gorkha,Gorkha,Foreign Employment,Priority,Verified,2026-05-06,2026-05-06 10:00:00
+C00067,Rai Hospitality Pvt. Ltd.,BUSINESS,,,,198433586,9890147573,info67@example.com,Bagmati,Bhaktapur,Bhaktapur,Business,SME,Verified,2021-02-16,2021-02-16 10:00:00
+C00068,Sunita Thapa,INDIVIDUAL,Female,1976-08-02,85-28-67-53064,946799779,9829419691,,Madhesh,Parsa,Birgunj,Software Developer,Priority,Verified,2025-05-01,2025-05-01 10:00:00
+C00069,Rina Sharma,INDIVIDUAL,Male,1990-02-20,40-76-70-12068,156263020,+977-9818530615,rina.sharma69@example.com,Madhesh,Dhanusha,Janakpur,Farmer,Retail,Verified,2026-05-31,2026-05-31 10:00:00
+C00070,Ramesh Poudel,INDIVIDUAL,Female,1961-11-21,94-67-69-70036,133447745,+977-9867213476,,Madhesh,Dhanusha,Janakpur,Businessperson,Retail,Verified,2024-01-26,2024-01-26 10:00:00
+C00071,Binod Koirala,INDIVIDUAL,Male,1969-04-28,45-75-77-52622,741444618,+977-9867740376,binod.koirala71@example.com,Koshi,Jhapa,Birtamod,Shopkeeper,Retail,Verified,2019-11-27,2019-11-27 10:00:00
+C00072,Manisha Adhikari,INDIVIDUAL,Male,1978-07-02,62-44-74-62262,202097643,9860237832,manisha.adhikari72@example.com,Sudurpashchim,Kailali,Dhangadhi,Foreign Employment,Retail,Verified,2025-03-08,2025-03-08 10:00:00
+C00073,Bikash Limbu,INDIVIDUAL,Male,1991-06-07,26-72-61-86869,,+977-9857459130,bikash.limbu73@example.com,Koshi,Jhapa,Birtamod,Shopkeeper,Retail,Pending,2019-12-16,2019-12-16 10:00:00
+C00074,Sarita Magar,INDIVIDUAL,Male,2003-07-10,37-20-75-39392,,+977-9847388792,sarita.magar74@example.com,Koshi,Sunsari,Dharan,Foreign Employment,Retail,Pending,2022-03-24,2022-03-24 10:00:00
+C00075,Laxmi Dahal,INDIVIDUAL,Female,1981-12-29,13-24-68-50499,,+977-9886010330,,Karnali,Jumla,Chandannath,Foreign Employment,Priority,Verified,2025-11-18,2025-11-18 10:00:00
+C00076,Manisha Mishra,INDIVIDUAL,Male,1995-09-01,68-44-65-58503,448303473,+977-9830881581,,Koshi,Morang,Biratnagar,Software Developer,Retail,Verified,2020-01-11,2020-01-11 10:00:00
+C00077,Laxmi Limbu,INDIVIDUAL,Female,1997-08-28,63-35-66-77154,561616250,+977-9875314742,laxmi.limbu77@example.com,Bagmati,Bhaktapur,Bhaktapur,Teacher,Retail,Verified,2023-12-20,2023-12-20 10:00:00
+C00078,Aarav Adhikari,INDIVIDUAL,Male,1976-12-13,27-33-69-53007,634063428,+977-9840884937,aarav.adhikari78@example.com,Karnali,Jumla,Chandannath,Government Employee,Retail,Pending,2019-08-13,2019-08-13 10:00:00
+C00079,Rina Rana,INDIVIDUAL,Male,1959-09-07,68-10-70-85465,534245762,+977-9853589647,rina.rana79@example.com,Koshi,Jhapa,Birtamod,Government Employee,Retail,Pending,2023-06-15,2023-06-15 10:00:00
+C00080,Gita Rai,INDIVIDUAL,Male,1993-12-04,77-11-72-50668,337911187,+977-9894989976,gita.rai80@example.com,Gandaki,Kaski,Pokhara,Foreign Employment,Retail,Verified,2019-12-27,2019-12-27 10:00:00
+C00081,Manisha Dahal,INDIVIDUAL,Female,1979-03-14,23-19-68-35856,264142683,+977-9876319264,,Gandaki,Kaski,Pokhara,Teacher,Retail,Verified,2022-12-09,2022-12-09 10:00:00
+C00082,Krishna Dahal,INDIVIDUAL,Other,1986-12-30,90-41-64-67640,574817290,+977-9857236885,krishna.dahal82@example.com,Sudurpashchim,Kanchanpur,Bhimdatta,Student,Retail,Verified,2025-05-01,2025-05-01 10:00:00
+C00083,Sandeep Magar,INDIVIDUAL,Male,1966-02-06,88-77-76-60394,695192667,+977-9897488142,,Koshi,Sunsari,Dharan,Businessperson,Retail,Verified,2023-02-19,2023-02-19 10:00:00
+C00084,Anita Basnet,INDIVIDUAL,Other,1965-07-26,74-23-61-42472,571825556,9860043345,anita.basnet84@example.com,Koshi,Sunsari,Dharan,Shopkeeper,Retail,Verified,2024-01-20,2024-01-20 10:00:00
+C00085,Sita Dahal,INDIVIDUAL,Female,1963-11-30,52-13-77-98916,370578414,+977-9888213973,sita.dahal85@example.com,Sudurpashchim,Kanchanpur,Bhimdatta,Software Developer,Retail,Pending,2025-09-14,2025-09-14 10:00:00
+C00086,Dipak Karki,INDIVIDUAL,Female,1965-08-08,49-72-72-94343,973150512,+977-9880651318,,Sudurpashchim,Kailali,Dhangadhi,Farmer,Retail,Verified,2026-06-05,2026-06-05 10:00:00
+C00087,Kamala Shrestha,INDIVIDUAL,Female,1988-08-28,72-25-67-28030,417604347,+977-9880669879,kamala.shrestha87@example.com,Koshi,Morang,Biratnagar,Teacher,Retail,Verified,2023-01-25,2023-01-25 10:00:00
+C00088,Dipak Karki,INDIVIDUAL,Male,1972-11-07,66-06-73-57749,355046107,+977-9870254091,,Madhesh,Parsa,Birgunj,Doctor,Retail,Verified,2025-09-12,2025-09-12 10:00:00
+C00089,Sabina Shah,INDIVIDUAL,Female,1997-07-12,69-37-72-75916,274008639,+977-9843554863,sabina.shah89@example.com,Lumbini,Rupandehi,Bhairahawa,Engineer,Retail,Verified,2021-03-05,2021-03-05 10:00:00
+C00090,Rina Rai,INDIVIDUAL,Male,1972-05-20,44-58-76-29313,,+977-9870549373,rina.rai90@example.com,Madhesh,Dhanusha,Janakpur,Teacher,Retail,Pending,2024-10-14,2024-10-14 10:00:00
+C00091,Sabina Poudel,INDIVIDUAL,Male,1965-04-28,57-29-60-51770,,9848504300,sabina.poudel91@example.com,Gandaki,Baglung,Baglung,Foreign Employment,Retail,Verified,2024-08-18,2024-08-18 10:00:00
+C00092,Sarita Sharma,INDIVIDUAL,Female,1959-09-15,42-28-64-81932,,+977-9848668339,sarita.sharma92@example.com,Lumbini,Rupandehi,Bhairahawa,Software Developer,Retail,Verified,2024-01-12,2024-01-12 10:00:00
+C00093,Suresh Thapa,INDIVIDUAL,Male,2002-11-04,86-69-60-92831,359779090,+977-9857354167,suresh.thapa93@example.com,Sudurpashchim,Kailali,Dhangadhi,Farmer,Retail,Verified,2025-12-26,2025-12-26 10:00:00
+C00094,Sabina Thapa,INDIVIDUAL,Female,2006-10-24,74-65-77-12665,604803700,+977-9844044361,,Koshi,Jhapa,Birtamod,Businessperson,Retail,Verified,2024-11-14,2024-11-14 10:00:00
+C00095,Dahal Enterprises Pvt. Ltd.,BUSINESS,,,,928393291,+977-9827905932,info95@example.com,Bagmati,Lalitpur,Lalitpur,Business,SME,Verified,2026-05-15,2026-05-15 10:00:00
+C00096,Suresh Bista,INDIVIDUAL,Male,1974-05-09,27-09-74-14847,147036629,+977-9851617680,suresh.bista96@example.com,Madhesh,Saptari,Rajbiraj,Engineer,Retail,Expired,2026-09-05,2026-09-05 10:00:00
+C00097,Roshan Dahal,INDIVIDUAL,Male,1990-01-10,16-43-68-26315,569172971,+977-9861894582,,Bagmati,Bhaktapur,Bhaktapur,Government Employee,Retail,Verified,2019-05-30,2019-05-30 10:00:00
+C00098,Rajesh Thapa,INDIVIDUAL,Female,1965-01-30,65-24-77-48504,185973340,+977-9890882505,rajesh.thapa98@example.com,gandaki,Kaski,Pokhara,Foreign Employment,Retail,Verified,2024-10-27,2024-10-27 10:00:00
+C00099,Manisha Khadka,INDIVIDUAL,Female,1997-01-08,45-08-62-97973,490102359,+977-9814179623,manisha.khadka99@example.com,Lumbini,Rupandehi,Butwal,Shopkeeper,Retail,Verified,2019-06-23,2019-06-23 10:00:00
+C00100,Bikash Poudel,INDIVIDUAL,Female,1990-11-12,56-50-78-14244,829137330,+977-9820319387,bikash.poudel100@example.com,Koshi,Sunsari,Dharan,Doctor,Retail,Verified,2020-06-01,2020-06-01 10:00:00
+C00101,Prakash Rai,INDIVIDUAL,Male,1974-09-10,73-67-72-83619,932111777,+977-9892124765,prakash.rai101@example.com,Sudurpashchim,Kailali,Dhangadhi,Student,Retail,Pending,2022-02-15,2022-02-15 10:00:00
+C00102,Rina Thapa,INDIVIDUAL,Male,1997-12-07,21-41-71-18511,411774120,+977-9895590648,rina.thapa102@example.com,Madhesh,Dhanusha,Janakpur,Student,Retail,Verified,2020-07-09,2020-07-09 10:00:00
+C00103,Prakash Yadav,INDIVIDUAL,Male,1991-02-05,69-71-64-90209,,+977-9874245343,,Bagmati,Kathmandu,Kathmandu,Teacher,Retail,Verified,2020-07-22,2020-07-22 10:00:00
+C00104,Binod Dahal,INDIVIDUAL,Male,1999-10-17,97-67-71-26821,,+977-9827318510,binod.dahal104@example.com,Koshi,Jhapa,Birtamod,Shopkeeper,Retail,Pending,2020-05-28,2020-05-28 10:00:00
+C00105,Karki Construction Pvt. Ltd.,BUSINESS,,,,276799196,+977-9840262109,,Madhesh,Dhanusha,Janakpur,Business,SME,Pending,2024-10-23,2024-10-23 10:00:00
+C00106,Sunita Dahal,INDIVIDUAL,Female,1982-08-16,26-39-79-79924,788255012,+977-9832978158,sunita.dahal106@example.com,Koshi,Jhapa,Birtamod,Farmer,Retail,Verified,2021-10-23,2021-10-23 10:00:00
+C00107,Sandeep Sharma,INDIVIDUAL,Male,1981-09-29,93-27-78-64602,132519237,9896155337,sandeep.sharma107@example.com,Karnali,Surkhet,Birendranagar,Doctor,Retail,Verified,2019-06-18,2019-06-18 10:00:00
+C00108,Kamala Chaudhary,INDIVIDUAL,Male,1963-05-18,30-57-73-73471,465278987,+977-9852857920,,Sudurpashchim,Kanchanpur,Bhimdatta,Software Developer,Priority,Pending,2023-07-22,2023-07-22 10:00:00
+C00109,Ramesh Joshi,INDIVIDUAL,Male,1979-09-09,69-16-68-68929,203950725,+977-9892594562,ramesh.joshi109@example.com,Madhesh,Parsa,Birgunj,Businessperson,Retail,Expired,2023-02-26,2023-02-26 10:00:00
+C00110,Manisha Basnet,INDIVIDUAL,Male,1972-04-18,73-66-74-75373,,+977-9877839607,,Bagmati,Makwanpur,Hetauda,Doctor,Priority,Verified,2025-06-24,2025-06-24 10:00:00
+C00111,Kamala Yadav,INDIVIDUAL,Female,2000-03-21,46-69-60-24089,383975609,+977-9863765155,kamala.yadav111@example.com,Koshi,Sunsari,Dharan,Foreign Employment,Retail,Verified,2019-07-27,2019-07-27 10:00:00
+C00112,Dipak Mishra,INDIVIDUAL,Male,1983-02-04,89-16-64-22672,953514394,+977-9829363237,dipak.mishra112@example.com,Bagmati,Chitwan,Bharatpur,Foreign Employment,Retail,Verified,2019-10-29,2019-10-29 10:00:00
+C00113,Rohan Bista,INDIVIDUAL,Male,2000-07-02,76-59-64-89463,,+977-9831810655,rohan.bista113@example.com,Koshi,Sunsari,Dharan,Farmer,Retail,Verified,2019-06-09,2019-06-09 10:00:00
+C00114,Ramesh Mishra,INDIVIDUAL,Female,1984-11-23,70-03-71-53416,547256709,+977-9894457912,,Karnali,Surkhet,Birendranagar,Software Developer,Retail,Verified,2022-10-09,2022-10-09 10:00:00
+C00115,Prakash Rana,INDIVIDUAL,Male,2001-02-07,31-68-80-91230,508226265,9886849080,prakash.rana115@example.com,Karnali,Surkhet,Birendranagar,Farmer,Retail,Verified,2025-06-23,2025-06-23 10:00:00
+C00116,Karki Suppliers Pvt. Ltd.,BUSINESS,,,,841419015,9892071195,info116@example.com,Bagmati Province,Makwanpur,Hetauda,Business,SME,Pending,2023-09-12,2023-09-12 10:00:00
+C00117,Ramesh Adhikari,INDIVIDUAL,Female,2000-12-01,77-49-70-32699,672440825,+977-9896343485,ramesh.adhikari117@example.com,Koshi,Sunsari,Dharan,Foreign Employment,Retail,Verified,2020-07-19,2020-07-19 10:00:00
+C00118,Nirmala Magar,INDIVIDUAL,Male,1984-09-13,46-27-75-51555,701818966,+977-9882905845,nirmala.magar118@example.com,Bagmati,Lalitpur,Lalitpur,Student,Retail,Expired,2022-02-16,2022-02-16 10:00:00
+C00119,Sita Magar,INDIVIDUAL,Female,1965-02-02,54-57-80-43612,329766590,+977-9885432781,sita.magar119@example.com,Madhesh,Parsa,Birgunj,Engineer,Retail,Verified,2022-04-04,2022-04-04 10:00:00
+C00120,Prakash Gurung,INDIVIDUAL,Female,2005-08-23,38-30-61-23133,870257350,9810695441,,Karnali,Surkhet,Birendranagar,Doctor,Priority,Expired,2021-09-07,2021-09-07 10:00:00
+C00121,Pooja Dahal,INDIVIDUAL,Male,1983-10-09,51-37-80-17754,,9815006085,pooja.dahal121@example.com,Sudurpashchim,Kailali,Dhangadhi,Teacher,Retail,Verified,2024-05-02,2024-05-02 10:00:00
+C00122,Sandeep Bhandari,INDIVIDUAL,Female,1974-09-19,47-05-60-49110,215213239,+977-9882920556,,Madhesh,Saptari,Rajbiraj,Foreign Employment,Retail,Pending,2019-05-29,2019-05-29 10:00:00
+C00123,Tamang Agro Pvt. Ltd.,BUSINESS,,,,968457290,+977-9871594457,info123@example.com,lumbini,Banke,Nepalgunj,Business,SME,Verified,2024-04-01,2024-04-01 10:00:00
+C00124,Neupane Agro Pvt. Ltd.,BUSINESS,,,,288436227,+977-9864423996,info124@example.com,Bagmati,Makwanpur,Hetauda,Business,SME,Verified,2022-04-23,2022-04-23 10:00:00
+C00125,Shrestha Hydropower Pvt. Ltd.,BUSINESS,,,,612662437,+977-9845002007,info125@example.com,Sudurpashchim,Kanchanpur,Bhimdatta,Business,SME,Verified,2020-01-26,2020-01-26 10:00:00
+C00126,Bishal Rana,INDIVIDUAL,Female,1981-06-19,93-47-67-18142,599714064,+977-9851738753,bishal.rana126@example.com,Bagmati,Makwanpur,Hetauda,Student,Retail,Verified,2022-05-21,2022-05-21 10:00:00
+C00127,Prakash Poudel,INDIVIDUAL,Female,2000-11-25,29-59-79-58971,689736058,+977-9839314711,,Gandaki,Kaski,Pokhara,Doctor,Retail,Verified,2025-11-22,2025-11-22 10:00:00
+C00128,Suresh Mishra,INDIVIDUAL,Female,1965-01-03,82-15-61-81781,,+977-9854039203,suresh.mishra128@example.com,Koshi,Jhapa,Birtamod,Engineer,Retail,Verified,2024-11-22,2024-11-22 10:00:00
+C00129,Bikash Mishra,INDIVIDUAL,Male,1962-12-29,68-17-76-64450,161994392,+977-9812921981,,Karnali,Surkhet,Birendranagar,Shopkeeper,Retail,Pending,2024-06-25,2024-06-25 10:00:00
+C00130,Sita Limbu,INDIVIDUAL,Male,1963-09-21,79-08-62-71875,539017530,9896688655,,Karnali,Surkhet,Birendranagar,Farmer,Retail,Verified,2019-10-27,2019-10-27 10:00:00
+C00131,Dipak Thapa,INDIVIDUAL,Female,2006-05-20,27-45-63-33392,,+977-9839888974,dipak.thapa131@example.com,Lumbini,Rupandehi,Butwal,Government Employee,Retail,Verified,2023-03-27,2023-03-27 10:00:00
+C00132,Manisha Joshi,INDIVIDUAL,Male,1992-01-11,39-32-74-55371,302379343,+977-9892533595,manisha.joshi132@example.com,LUMBINI,Rupandehi,Butwal,Teacher,Priority,Pending,2026-07-21,2026-07-21 10:00:00
+C00133,Rai Traders Pvt. Ltd.,BUSINESS,,,,579362443,+977-9816533225,info133@example.com,Bagmati,Kathmandu,Kathmandu,Business,SME,Verified,2019-10-03,2019-10-03 10:00:00
+C00134,Roshan Subedi,INDIVIDUAL,Male,2003-03-17,47-30-78-51799,929506584,+977-9898612211,,Lumbini,Dang,Ghorahi,Foreign Employment,Retail,Verified,2021-06-08,2021-06-08 10:00:00
+C00135,Hari Rana,INDIVIDUAL,Female,1996-04-29,81-64-61-55143,,+977-9865878146,hari.rana135@example.com,Lumbini,Dang,Ghorahi,Government Employee,Retail,Verified,2025-08-20,2025-08-20 10:00:00
+C00136,Prakash Poudel,INDIVIDUAL,Male,1970-12-14,69-08-77-64090,,+977-9844224936,prakash.poudel136@example.com,Lumbini,Dang,Ghorahi,Shopkeeper,Retail,Verified,2024-04-23,2024-04-23 10:00:00
+C00137,Nirmala Rana,INDIVIDUAL,Female,1962-08-16,44-49-79-89026,178151583,+977-9885007641,nirmala.rana137@example.com,Gandaki,Kaski,Pokhara,Engineer,Retail,Verified,2020-01-14,2020-01-14 10:00:00
+C00138,Sunita Adhikari,INDIVIDUAL,Female,1968-07-11,71-32-79-36805,356979659,+977-9872579077,sunita.adhikari138@example.com,Bagmati,Chitwan,Bharatpur,Shopkeeper,Retail,Verified,2019-03-04,2019-03-04 10:00:00
+C00139,Suresh Rai,INDIVIDUAL,Female,2000-02-14,50-27-71-51015,704006325,9884264220,suresh.rai139@example.com,Lumbini,Banke,Nepalgunj,Engineer,Retail,Verified,2024-07-29,2024-07-29 10:00:00
+C00140,Binod Poudel,INDIVIDUAL,Male,1980-01-18,73-71-80-99764,919652226,+977-9875846624,binod.poudel140@example.com,Madhesh Province,Parsa,Birgunj,Doctor,Retail,Verified,2021-03-14,2021-03-14 10:00:00
+C00141,Pooja Shrestha,INDIVIDUAL,Female,2006-08-21,92-08-76-14433,,+977-9810856822,pooja.shrestha141@example.com,Madhesh,Parsa,Birgunj,Teacher,Retail,Pending,2025-02-16,2025-02-16 10:00:00
+C00142,Sunita Mishra,INDIVIDUAL,Male,1963-06-04,89-62-75-12061,692322761,+977-9846875077,sunita.mishra142@example.com,Madhesh,Parsa,Birgunj,Government Employee,Priority,Verified,2019-02-07,2019-02-07 10:00:00
+C00143,Anju Shrestha,INDIVIDUAL,Male,1966-08-23,77-20-67-35156,371031968,9860070135,anju.shrestha143@example.com,Sudurpashchim,Kanchanpur,Bhimdatta,Foreign Employment,Retail,Verified,2023-10-30,2023-10-30 10:00:00
+C00144,Laxmi Thapa,INDIVIDUAL,Female,1960-11-04,21-52-72-59436,160252954,+977-9868238367,laxmi.thapa144@example.com,Bagmati,Lalitpur,Lalitpur,Businessperson,Retail,Verified,2022-05-13,2022-05-13 10:00:00
+C00145,Bimala Gurung,INDIVIDUAL,Male,2000-08-29,44-06-62-99709,,+977-9852209421,bimala.gurung145@example.com,Madhesh,Dhanusha,Janakpur,Shopkeeper,Retail,Verified,2024-12-03,2024-12-03 10:00:00
+C00146,Magar Hydropower Pvt. Ltd.,BUSINESS,,,,705545509,+977-9862231715,,Gandaki,Baglung,Baglung,Business,SME,Verified,2019-11-12,2019-11-12 10:00:00
+C00147,Manisha Thapa,INDIVIDUAL,Female,1989-01-11,16-13-73-40427,,+977-9889941241,manisha.thapa147@example.com,Madhesh,Parsa,Birgunj,Foreign Employment,Retail,Verified,2026-09-24,2026-09-24 10:00:00
+C00148,Yadav Agro Pvt. Ltd.,BUSINESS,,,,482049366,+977-9834929311,info148@example.com,Bagmati,Bhaktapur,Bhaktapur,Business,SME,Verified,2024-01-20,2024-01-20 10:00:00
+C00149,Poudel Enterprises Pvt. Ltd.,BUSINESS,,,,188087644,+977-9895080736,info149@example.com,Karnali,Jumla,Chandannath,Business,SME,Verified,2022-04-24,2022-04-24 10:00:00
+C00150,Kamala Chaudhary,INDIVIDUAL,Male,1982-03-15,23-17-62-34561,698058121,+977-9822028437,kamala.chaudhary150@example.com,Koshi,Jhapa,Birtamod,Shopkeeper,Retail,Verified,2019-01-22,2019-01-22 10:00:00
+C00151,Aarav Magar,INDIVIDUAL,Male,1965-08-07,81-32-78-78302,508807900,+977-9876185975,aarav.magar151@example.com,Bagmati,Makwanpur,Hetauda,Farmer,Priority,Verified,2023-04-27,2023-04-27 10:00:00
+C00152,Anju Thapa,INDIVIDUAL,Male,1980-02-15,90-64-79-90828,214860711,+977-9854589439,,Bagmati,Chitwan,Bharatpur,Farmer,Retail,Verified,2024-06-06,2024-06-06 10:00:00
+C00153,Gita Dahal,INDIVIDUAL,Female,1970-03-19,48-42-79-36326,290736564,+977-9894946730,gita.dahal153@example.com,Lumbini,Rupandehi,Butwal,Government Employee,Retail,Verified,2022-10-03,2022-10-03 10:00:00
+C00154,Sandeep Bhandari,INDIVIDUAL,Male,1975-12-05,85-70-65-99353,128900946,+977-9849101812,sandeep.bhandari154@example.com,Gandaki,Baglung,Baglung,Doctor,Retail,Verified,2022-02-22,2022-02-22 10:00:00
+C00155,Pooja Karki,INDIVIDUAL,Female,1979-09-18,42-20-73-59412,742026586,+977-9866143368,pooja.karki155@example.com,Gandaki,Gorkha,Gorkha,Doctor,Retail,Verified,2026-07-19,2026-07-19 10:00:00
+C00156,Krishna Thapa,INDIVIDUAL,Male,1980-04-09,94-46-65-94803,704753177,+977-9867774765,krishna.thapa156@example.com,Lumbini,Dang,Ghorahi,Government Employee,Retail,Verified,2025-08-29,2025-08-29 10:00:00
+C00157,Bishal Bista,INDIVIDUAL,Female,1997-12-29,57-51-74-99070,637371044,+977-9824032377,bishal.bista157@example.com,Lumbini,Banke,Nepalgunj,Farmer,Retail,Pending,2025-04-04,2025-04-04 10:00:00
+C00158,Magar Trading Concern Pvt. Ltd.,BUSINESS,,,,588909690,+977-9856748074,info158@example.com,Madhesh,Parsa,Birgunj,Business,Corporate,Verified,2022-11-27,2022-11-27 10:00:00
+C00159,Kamala Gurung,INDIVIDUAL,Female,1968-04-29,12-44-80-24334,276473863,+977-9854424679,kamala.gurung159@example.com,Bagmati,Makwanpur,Hetauda,Engineer,Retail,Expired,2019-10-03,2019-10-03 10:00:00
+C00160,Maya Shrestha,INDIVIDUAL,Female,1996-10-08,60-04-79-35863,561228852,+977-9847358810,maya.shrestha160@example.com,Gandaki,Baglung,Baglung,Government Employee,Priority,Pending,2026-01-23,2026-01-23 10:00:00
+C00161,Shrestha Trading Concern Pvt. Ltd.,BUSINESS,,,,450023635,+977-9875697427,info161@example.com,Madhesh,Dhanusha,Janakpur,Business,SME,Verified,2025-01-08,2025-01-08 10:00:00
+C00162,Bishal Rai,INDIVIDUAL,Male,1999-01-29,89-23-69-90541,821672704,+977-9825696616,bishal.rai162@example.com,Karnali,Jumla,Chandannath,Farmer,Retail,Verified,2023-05-27,2023-05-27 10:00:00
+C00163,Rohan Neupane,INDIVIDUAL,Male,1974-08-31,72-69-80-32706,625749126,+977-9870532325,rohan.neupane163@example.com,Gandaki,Gorkha,Gorkha,Student,Priority,Pending,2025-09-08,2025-09-08 10:00:00
+C00164,Sunita Bhandari,INDIVIDUAL,Female,2003-05-07,93-64-73-99744,862509565,+977-9814142053,sunita.bhandari164@example.com,Lumbini,Rupandehi,Bhairahawa,Doctor,Retail,Verified,2020-07-13,2020-07-13 10:00:00
+C00165,Magar Hydropower Pvt. Ltd.,BUSINESS,,,,938313402,+977-9876479831,info165@example.com,Bagmati,Lalitpur,Lalitpur,Business,SME,Verified,2025-01-11,2025-01-11 10:00:00
+C00166,Joshi Traders Pvt. Ltd.,BUSINESS,,,,916048218,+977-9867063296,info166@example.com,Lumbini,Dang,Ghorahi,Business,Corporate,Pending,2023-02-11,2023-02-11 10:00:00
+C00167,Suresh Tamang,INDIVIDUAL,Male,1965-10-21,66-16-67-37509,,+977-9891907952,,Bagmati,Chitwan,Bharatpur,Software Developer,Retail,Verified,2019-05-13,2019-05-13 10:00:00
+C00168,Gurung Trading Concern Pvt. Ltd.,BUSINESS,,,,671532152,9853440052,info168@example.com,Bagmati,Kathmandu,Kathmandu,Business,SME,Verified,2021-04-27,2021-04-27 10:00:00
+C00169,Sandeep Rai,INDIVIDUAL,Male,1994-12-05,17-36-80-26631,242475723,+977-9843226234,sandeep.rai169@example.com,Lumbini,Banke,Nepalgunj,Engineer,Priority,Verified,2026-08-14,2026-08-14 10:00:00
+C00170,Rajesh Dahal,INDIVIDUAL,Male,1998-07-20,19-12-72-77582,845932321,+977-9888108751,rajesh.dahal170@example.com,Karnali,Surkhet,Birendranagar,Foreign Employment,Retail,Verified,2026-02-03,2026-02-03 10:00:00
+C00171,Laxmi Bista,INDIVIDUAL,Male,1963-09-07,78-51-66-66314,,+977-9855332729,,Lumbini,Rupandehi,Butwal,Doctor,Retail,Verified,2026-02-13,2026-02-13 10:00:00
+C00172,Roshan Gurung,INDIVIDUAL,Male,1999-03-26,12-16-65-67840,559346003,+977-9897241147,,Bagmati,Makwanpur,Hetauda,Engineer,Retail,Pending,2026-08-27,2026-08-27 10:00:00
+C00173,Sabina Tamang,INDIVIDUAL,Male,1972-11-06,16-51-80-50043,910924352,+977-9822775337,sabina.tamang173@example.com,Koshi,Jhapa,Birtamod,Engineer,Retail,Verified,2026-05-05,2026-05-05 10:00:00
+C00174,Shah Hospitality Pvt. Ltd.,BUSINESS,,,,109971784,9826185823,info174@example.com,Bagmati,Lalitpur,Lalitpur,Business,SME,Verified,2024-10-28,2024-10-28 10:00:00
+C00175,Bhandari Enterprises Pvt. Ltd.,BUSINESS,,,,884651200,+977-9859333294,info175@example.com,Koshi Province,Jhapa,Birtamod,Business,Corporate,Verified,2021-07-26,2021-07-26 10:00:00
+C00176,Laxmi Karki,INDIVIDUAL,Male,1958-10-05,88-22-74-56030,774395804,+977-9869375757,laxmi.karki176@example.com,Madhesh,Parsa,Birgunj,Farmer,Retail,Verified,2026-03-12,2026-03-12 10:00:00
+C00177,Rana Suppliers Pvt. Ltd.,BUSINESS,,,,477458516,+977-9828767690,info177@example.com,Madhesh,Dhanusha,Janakpur,Business,Corporate,Verified,2025-08-11,2025-08-11 10:00:00
+C00178,Manisha Koirala,INDIVIDUAL,Male,1960-05-28,94-39-66-77862,302557660,+977-9842123815,manisha.koirala178@example.com,Karnali,Jumla,Chandannath,Government Employee,Retail,Verified,2025-09-23,2025-09-23 10:00:00
+C00179,Ramesh Sharma,INDIVIDUAL,Other,1986-05-24,26-50-78-65163,833303441,+977-9819796799,,karnali,Jumla,Chandannath,Farmer,Retail,Verified,2019-10-18,2019-10-18 10:00:00
+C00180,Anju Bhandari,INDIVIDUAL,Female,2002-12-14,63-55-72-20803,677303044,+977-9820606094,anju.bhandari180@example.com,Koshi,Sunsari,Dharan,Software Developer,Retail,Verified,2019-09-05,2019-09-05 10:00:00
+C00181,Dipak Neupane,INDIVIDUAL,Female,1963-12-07,49-56-67-17589,566523205,+977-9851512209,dipak.neupane181@example.com,Lumbini,Dang,Ghorahi,Teacher,Retail,Verified,2022-08-31,2022-08-31 10:00:00
+C00182,Ganesh Sharma,INDIVIDUAL,Male,1989-02-07,76-67-68-31884,905066256,+977-9813940129,ganesh.sharma182@example.com,Koshi,Morang,Biratnagar,Student,Retail,Verified,2020-07-16,2020-07-16 10:00:00
+C00183,Krishna Thapa,INDIVIDUAL,Female,2003-10-29,56-08-75-84302,268910304,+977-9825479814,,BAGMATI,Bhaktapur,Bhaktapur,Student,Retail,Verified,2025-06-19,2025-06-19 10:00:00
+C00184,Gurung Hospitality Pvt. Ltd.,BUSINESS,,,,490816787,+977-9814746418,info184@example.com,Koshi,Morang,Biratnagar,Business,SME,Pending,2021-09-28,2021-09-28 10:00:00
+C00185,Binod Poudel,INDIVIDUAL,Male,1986-09-14,44-10-78-58864,822977979,9816164431,,Gandaki,Gorkha,Gorkha,Businessperson,Retail,Verified,2021-07-08,2021-07-08 10:00:00
+C00186,Binod Thapa,INDIVIDUAL,Female,1958-09-19,57-26-69-83899,894113665,9876217748,binod.thapa186@example.com,Bagmati,Chitwan,Bharatpur,Software Developer,Retail,Verified,2022-06-26,2022-06-26 10:00:00
+C00187,Rohan Sharma,INDIVIDUAL,Female,1960-02-23,39-70-71-93354,,+977-9898221829,rohan.sharma187@example.com,Lumbini,Dang,Ghorahi,Businessperson,Retail,Verified,2021-10-01,2021-10-01 10:00:00
+C00188,Prakash Limbu,INDIVIDUAL,Female,1963-05-17,28-36-62-15754,,9871533194,,Bagmati,Kathmandu,Kathmandu,Shopkeeper,Retail,Verified,2024-12-10,2024-12-10 10:00:00
+C00189,Bhandari Enterprises Pvt. Ltd.,BUSINESS,,,,735543236,+977-9827543369,info189@example.com,Madhesh,Parsa,Birgunj,Business,SME,Verified,2026-02-23,2026-02-23 10:00:00
+C00190,Binod Chaudhary,INDIVIDUAL,Male,1964-09-13,35-18-78-24283,276496293,+977-9881930575,binod.chaudhary190@example.com,Gandaki,Baglung,Baglung,Doctor,Retail,Verified,2022-08-29,2022-08-29 10:00:00
+C00191,Rina Rai,INDIVIDUAL,Male,1985-04-17,99-06-66-52964,863599447,+977-9816570040,rina.rai191@example.com,Lumbini,Rupandehi,Butwal,Engineer,Retail,Verified,2021-12-21,2021-12-21 10:00:00
+C00192,Rina Chaudhary,INDIVIDUAL,Female,1980-06-01,22-60-63-28322,166216779,+977-9859961172,,Koshi,Morang,Biratnagar,Engineer,Priority,Pending,2023-07-15,2023-07-15 10:00:00
+C00193,Thapa Traders Pvt. Ltd.,BUSINESS,,,,169226321,+977-9827286109,info193@example.com,Karnali,Surkhet,Birendranagar,Business,SME,Pending,2021-11-26,2021-11-26 10:00:00
+C00194,Suresh Gurung,INDIVIDUAL,Male,1996-11-10,60-64-60-60165,285550328,+977-9847561442,suresh.gurung194@example.com,Madhesh Province,Dhanusha,Janakpur,Foreign Employment,Retail,Verified,2019-06-24,2019-06-24 10:00:00
+C00195,Krishna Magar,INDIVIDUAL,Female,2000-12-22,17-12-68-60202,314166184,+977-9882968364,,Karnali,Jumla,Chandannath,Shopkeeper,Retail,Expired,2021-10-03,2021-10-03 10:00:00
+C00196,Nirmala Yadav,INDIVIDUAL,Male,2003-01-27,51-50-68-33568,741148802,+977-9847706144,,Gandaki,Kaski,Pokhara,Engineer,Priority,Expired,2024-05-18,2024-05-18 10:00:00
+C00197,Maya Rai,INDIVIDUAL,Male,1979-08-21,44-69-61-38758,956191734,+977-9833315234,,Karnali,Surkhet,Birendranagar,Government Employee,Retail,Verified,2021-08-11,2021-08-11 10:00:00
+C00198,Aarav Bista,INDIVIDUAL,Female,1970-10-01,82-25-75-81057,626602103,+977-9839368039,aarav.bista198@example.com,Gandaki,Kaski,Pokhara,Businessperson,Priority,Verified,2025-08-20,2025-08-20 10:00:00
+C00199,Anju Karki,INDIVIDUAL,Male,1973-12-03,51-08-60-29360,252098390,+977-9819735027,,Karnali,Jumla,Chandannath,Teacher,Retail,Pending,2021-04-05,2021-04-05 10:00:00
+C00200,Kamala Basnet,INDIVIDUAL,Male,1972-02-18,65-63-80-51586,703418543,+977-9889047551,kamala.basnet200@example.com,Madhesh,Dhanusha,Janakpur,Software Developer,Retail,Verified,2022-10-10,2022-10-10 10:00:00

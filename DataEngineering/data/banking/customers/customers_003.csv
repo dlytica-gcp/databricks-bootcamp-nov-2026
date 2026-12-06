@@ -1,0 +1,9 @@
+customer_id,full_name,customer_type,gender,date_of_birth,citizenship_no,pan_no,mobile_no,email,province,district,city,occupation,customer_segment,kyc_status,onboarding_date,updated_at,email_verified
+C00216,Rina Rai,INDIVIDUAL,Male,1978-03-15,47-04-67-25289,207567569,+977-9850665627,rina.rai216@example.com,Lumbini,Dang,Ghorahi,Farmer,Retail,Verified,2026-11-28,2026-11-28 10:00:00,false
+C00217,Sabina Thapa,INDIVIDUAL,Male,1983-05-14,89-21-63-76979,201605556,+977-9893928622,sabina.thapa217@example.com,Sudurpashchim,Kanchanpur,Bhimdatta,Student,Retail,Verified,2026-11-27,2026-11-27 10:00:00,false
+C00218,Pooja Adhikari,INDIVIDUAL,Male,1981-03-06,41-07-61-98305,,+977-9897704043,pooja.adhikari218@example.com,Madhesh,Dhanusha,Janakpur,Government Employee,Retail,Verified,2026-11-27,2026-11-27 10:00:00,true
+C00219,Anju Joshi,INDIVIDUAL,Male,2001-05-16,68-45-79-15717,109974963,+977-9891044634,anju.joshi219@example.com,Lumbini,Rupandehi,Butwal,Engineer,Retail,Verified,2026-11-28,2026-11-28 10:00:00,false
+C00220,Sunita Bhandari,INDIVIDUAL,Male,1988-07-07,24-29-79-17768,,+977-9829150513,sunita.bhandari220@example.com,Gandaki,Kaski,Pokhara,Businessperson,Retail,Verified,2026-11-28,2026-11-28 10:00:00,false
+C00221,Kamala Dahal,INDIVIDUAL,Male,1964-09-05,10-56-68-33382,772672737,+977-9818158174,,Karnali,Jumla,Chandannath,Engineer,Retail,Expired,2026-11-28,2026-11-28 10:00:00,true
+C00222,Roshan Koirala,INDIVIDUAL,Male,2001-10-01,18-37-75-49305,424426657,+977-9852600299,roshan.koirala222@example.com,Koshi,Jhapa,Birtamod,Shopkeeper,Retail,Pending,2026-11-28,2026-11-28 10:00:00,true
+C00223,Dipak Dahal,INDIVIDUAL,Male,1997-10-14,20-36-78-27496,672748793,+977-9841437619,dipak.dahal223@example.com,Koshi,Jhapa,Birtamod,Shopkeeper,Retail,Verified,2026-11-27,2026-11-27 10:00:00,false

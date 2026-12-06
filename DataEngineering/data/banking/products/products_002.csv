@@ -1,0 +1,3 @@
+product_id,product_name,product_category,product_type,interest_rate,min_balance,currency,status,launch_date,updated_at
+PRD001,Regular Savings,DEPOSIT,SAVINGS,3.25,500,NPR,ACTIVE,2020-01-01,2026-11-20 10:00:00
+PRD005,Fixed Deposit 1 Year,DEPOSIT,FIXED_DEPOSIT,6.75,25000,NPR,ACTIVE,2020-01-01,2026-11-20 10:00:00
