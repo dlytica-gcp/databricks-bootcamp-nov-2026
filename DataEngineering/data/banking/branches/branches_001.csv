@@ -1,0 +1,27 @@
+branch_id,branch_name,branch_type,province,district,city,opened_date,status,updated_at
+BR001,Head Office Durbarmarg,HEAD_OFFICE,Bagmati,Kathmandu,Kathmandu,2020-05-05,ACTIVE,2026-01-01 00:00:00
+BR002,New Road Branch,BRANCH,Bagmati,Kathmandu,Kathmandu,2008-07-01,ACTIVE,2026-01-01 00:00:00
+BR003,Thamel Branch,BRANCH,Bagmati,Kathmandu,Kathmandu,2006-07-24,ACTIVE,2026-01-01 00:00:00
+BR004,Baneshwor Branch,BRANCH,Bagmati,Kathmandu,Kathmandu,2022-08-19,ACTIVE,2026-01-01 00:00:00
+BR005,Patan Branch,BRANCH,Bagmati,Lalitpur,Lalitpur,2012-03-03,ACTIVE,2026-01-01 00:00:00
+BR006,Bhaktapur Branch,BRANCH,Bagmati,Bhaktapur,Bhaktapur,2011-06-30,ACTIVE,2026-01-01 00:00:00
+BR007,Bharatpur Branch,BRANCH,Bagmati,Chitwan,Bharatpur,2011-01-03,ACTIVE,2026-01-01 00:00:00
+BR008,Hetauda Branch,BRANCH,Bagmati,Makwanpur,Hetauda,2009-02-17,ACTIVE,2026-01-01 00:00:00
+BR009,Pokhara Provincial Office,PROVINCIAL_OFFICE,Gandaki,Kaski,Pokhara,2022-07-09,ACTIVE,2026-01-01 00:00:00
+BR010,Pokhara Lakeside Branch,BRANCH,Gandaki,Kaski,Pokhara,2008-04-19,ACTIVE,2026-01-01 00:00:00
+BR011,Baglung Branch,BRANCH,Gandaki,Baglung,Baglung,2021-03-06,ACTIVE,2026-01-01 00:00:00
+BR012,Gorkha Branch,BRANCH,Gandaki,Gorkha,Gorkha,2022-08-12,ACTIVE,2026-01-01 00:00:00
+BR013,Biratnagar Provincial Office,PROVINCIAL_OFFICE,Koshi,Morang,Biratnagar,2018-03-26,ACTIVE,2026-01-01 00:00:00
+BR014,Dharan Branch,BRANCH,Koshi,Sunsari,Dharan,2007-12-14,ACTIVE,2026-01-01 00:00:00
+BR015,Birtamod Branch,BRANCH,Koshi,Jhapa,Birtamod,2019-03-31,ACTIVE,2026-01-01 00:00:00
+BR016,Janakpur Provincial Office,PROVINCIAL_OFFICE,Madhesh,Dhanusha,Janakpur,2015-06-19,ACTIVE,2026-01-01 00:00:00
+BR017,Birgunj Branch,BRANCH,Madhesh,Parsa,Birgunj,2006-09-18,ACTIVE,2026-01-01 00:00:00
+BR018,Rajbiraj Branch,BRANCH,Madhesh,Saptari,Rajbiraj,2006-09-02,ACTIVE,2026-01-01 00:00:00
+BR019,Butwal Provincial Office,PROVINCIAL_OFFICE,Lumbini,Rupandehi,Butwal,2008-02-07,ACTIVE,2026-01-01 00:00:00
+BR020,Bhairahawa Branch,BRANCH,Lumbini,Rupandehi,Bhairahawa,2010-11-27,ACTIVE,2026-01-01 00:00:00
+BR021,Nepalgunj Branch,BRANCH,Lumbini,Banke,Nepalgunj,2011-03-21,ACTIVE,2026-01-01 00:00:00
+BR022,Ghorahi Branch,BRANCH,Lumbini,Dang,Ghorahi,2017-05-02,ACTIVE,2026-01-01 00:00:00
+BR023,Birendranagar Provincial Office,PROVINCIAL_OFFICE,Karnali,Surkhet,Birendranagar,2019-07-03,ACTIVE,2026-01-01 00:00:00
+BR024,Jumla Extension Counter,EXTENSION_COUNTER,Karnali,Jumla,Chandannath,2006-08-06,ACTIVE,2026-01-01 00:00:00
+BR025,Dhangadhi Provincial Office,PROVINCIAL_OFFICE,Sudurpashchim,Kailali,Dhangadhi,2018-08-03,ACTIVE,2026-01-01 00:00:00
+BR026,Mahendranagar Branch,BRANCH,Sudurpashchim,Kanchanpur,Bhimdatta,2010-06-17,ACTIVE,2026-01-01 00:00:00
