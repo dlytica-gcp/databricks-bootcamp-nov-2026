@@ -1,6 +1,6 @@
 ## Genie code steps
 
-Write all generated scripts in databricks-bootcamp-nov-2026/DataEngineering/day4/pipelines
+Write all generated scripts in databricks-bootcamp-nov-2026/DataEngineering/day_4/pipelines
 
 1. Transfer the test data from data folder to data catalog banking schema, create the catalog and schema if not exists, full volume path Volumes/data/landing/banking/ - script name can be ingestion-pipeline
 
